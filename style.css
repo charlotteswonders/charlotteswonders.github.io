@@ -165,7 +165,7 @@ main {
 .hero-image {
   min-height: 400px;
   background-color: #e9e2d5;
-  background-image: url('images/hero.jpg');
+  background-image: url('images/hero.png');
   background-position: center;
   background-size: cover;
 }
