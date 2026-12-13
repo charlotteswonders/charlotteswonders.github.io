@@ -1,0 +1,523 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Allura&family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap');
+
+:root {
+  --red: #a5223d;
+  --deep-red: #841c32;
+  --pink: #f5dce1;
+  --blush: #fbeef0;
+  --ivory: #fffdf7;
+  --gold: #c5a36a;
+  --text: #493d39;
+  --white: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--ivory);
+  color: var(--text);
+  font-family: 'Montserrat', sans-serif;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+button, a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid var(--red);
+  outline-offset: 5px;
+}
+
+/* TOP BAR */
+
+.topbar {
+  background: var(--deep-red);
+  color: white;
+  padding: 8px 5%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+
+.language {
+  white-space: nowrap;
+}
+
+.language button {
+  background: transparent;
+  border: none;
+  color: white;
+  font-family: inherit;
+  font-size: 11px;
+  padding: 4px 7px;
+  cursor: pointer;
+}
+
+.language button:hover {
+  text-decoration: underline;
+}
+
+/* BRAND HEADER */
+
+.brand {
+  text-align: center;
+  padding: 22px 15px 25px;
+  background: var(--ivory);
+}
+
+.brand-flower {
+  width: 70px;
+  height: 65px;
+  object-fit: contain;
+  margin: 0 auto;
+}
+
+.brand h1 {
+  font-family: 'Allura', cursive;
+  font-size: clamp(48px, 7vw, 90px);
+  color: var(--red);
+  font-weight: 400;
+  line-height: 1.1;
+}
+
+.categories {
+  font-size: 10px;
+  letter-spacing: 3px;
+  color: var(--deep-red);
+  margin-top: 5px;
+}
+
+.tagline {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-style: italic;
+  font-size: 21px;
+  color: #786458;
+  margin-top: 8px;
+}
+
+/* NAVIGATION */
+
+nav {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px 24px;
+  padding: 14px 20px;
+  border-top: 1px solid #ddc9a5;
+  border-bottom: 1px solid #ddc9a5;
+  background: var(--ivory);
+}
+
+nav a {
+  font-size: 10px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1.2px;
+  transition: color 0.2s;
+}
+
+nav a:hover {
+  color: var(--red);
+}
+
+/* MAIN LAYOUT */
+
+main {
+  max-width: 1500px;
+  margin: auto;
+}
+
+/* HOMEPAGE BANNER */
+
+.hero {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  min-height: 400px;
+  margin: 25px 4%;
+  overflow: hidden;
+}
+
+.hero-image {
+  min-height: 400px;
+  background-color: #e9e2d5;
+  background-image: url('images/hero.jpg');
+  background-position: center;
+  background-size: cover;
+}
+
+.hero-content {
+  background: linear-gradient(
+    135deg,
+    #fff6f6,
+    #f2d9df
+  );
+  padding: 45px 12%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.eyebrow {
+  color: var(--red);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 2.5px;
+  margin-bottom: 12px;
+}
+
+.hero h2 {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: clamp(38px, 4vw, 64px);
+  font-weight: 500;
+  color: var(--deep-red);
+  line-height: 1.05;
+  margin-bottom: 18px;
+}
+
+.hero-content p:not(.eyebrow) {
+  font-size: 13px;
+  max-width: 420px;
+  margin-bottom: 25px;
+}
+
+/* BUTTONS */
+
+.button {
+  display: inline-block;
+  background: var(--red);
+  color: white;
+  padding: 12px 24px;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  text-align: center;
+  transition: background 0.2s;
+}
+
+.button:hover {
+  background: var(--deep-red);
+}
+
+/* EXPLORE THE WONDERS */
+
+.journal {
+  padding: 20px 4% 40px;
+}
+
+.section-title {
+  text-align: center;
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 27px;
+  font-weight: 600;
+  color: var(--deep-red);
+  letter-spacing: 3px;
+  margin-bottom: 24px;
+}
+
+.section-title::after {
+  content: '';
+  display: block;
+  width: 65px;
+  height: 1px;
+  background: var(--gold);
+  margin: 12px auto 0;
+}
+
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.category-card {
+  background: var(--white);
+  border: 1px solid #eadfd5;
+  border-radius: 9px;
+  overflow: hidden;
+  text-align: center;
+  transition: transform 0.25s, box-shadow 0.25s;
+}
+
+.category-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 22px rgba(90, 50, 45, 0.09);
+}
+
+.category-card img {
+  width: 100%;
+  aspect-ratio: 1.15;
+  object-fit: cover;
+  background: var(--blush);
+}
+
+.category-card h3 {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  color: var(--deep-red);
+  font-size: 19px;
+  font-weight: 600;
+  line-height: 1.2;
+  padding: 16px 7px;
+}
+
+/* REFLECTION */
+
+.reflection {
+  background: var(--blush);
+  border-top: 1px solid #ebd4d9;
+  border-bottom: 1px solid #ebd4d9;
+  padding: 30px 20px;
+  text-align: center;
+  margin: 0 4%;
+}
+
+.reflection blockquote {
+  font-family: 'Allura', cursive;
+  font-size: clamp(32px, 4vw, 48px);
+  color: var(--red);
+  line-height: 1.3;
+}
+
+/* COMMUNITY */
+
+.community {
+  text-align: center;
+  padding: 45px 20px;
+}
+
+.community h2,
+.founder h2 {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 38px;
+  font-weight: 500;
+  color: var(--deep-red);
+  line-height: 1.2;
+  margin-bottom: 15px;
+}
+
+.community p {
+  max-width: 650px;
+  margin: 0 auto 22px;
+}
+
+/* FOUNDER SECTION */
+
+.founder {
+  display: grid;
+  grid-template-columns: 0.8fr 1.2fr;
+  align-items: center;
+  background: #faf1e9;
+  margin: 10px 4% 45px;
+}
+
+.founder-photo {
+  background: var(--pink);
+  min-height: 350px;
+}
+
+.founder-photo img {
+  width: 100%;
+  height: 100%;
+  min-height: 350px;
+  max-height: 550px;
+  object-fit: cover;
+  object-position: center;
+}
+
+.founder-content {
+  padding: 40px 10%;
+}
+
+.signature {
+  font-family: 'Allura', cursive;
+  font-size: 38px;
+  color: var(--red);
+  margin: 15px 0;
+}
+
+/* FOOTER */
+
+footer {
+  background: var(--deep-red);
+  color: var(--ivory);
+  text-align: center;
+  padding: 35px 20px;
+}
+
+footer h2 {
+  font-family: 'Allura', cursive;
+  font-size: 46px;
+  font-weight: 400;
+  line-height: 1.3;
+}
+
+footer p {
+  font-size: 12px;
+  letter-spacing: 2px;
+  margin-top: 8px;
+}
+
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 22px;
+  margin: 20px 0;
+  font-size: 12px;
+}
+
+.footer-links a:hover {
+  text-decoration: underline;
+}
+
+footer small {
+  font-size: 10px;
+  opacity: 0.85;
+}
+
+/* TABLET DESIGN */
+
+@media (max-width: 1050px) {
+
+  .category-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  nav {
+    gap: 12px 18px;
+  }
+
+  .hero-content {
+    padding: 35px 8%;
+  }
+
+}
+
+/* MOBILE DESIGN */
+
+@media (max-width: 700px) {
+
+  .topbar {
+    font-size: 8px;
+    letter-spacing: 1px;
+    padding: 8px 12px;
+  }
+
+  .brand {
+    padding: 20px 10px;
+  }
+
+  .brand-flower {
+    width: 55px;
+    height: 55px;
+  }
+
+  .categories {
+    font-size: 8px;
+    letter-spacing: 1.5px;
+  }
+
+  .tagline {
+    font-size: 18px;
+  }
+
+  nav {
+    gap: 10px 15px;
+    padding: 12px;
+  }
+
+  nav a {
+    font-size: 9px;
+  }
+
+  .hero {
+    grid-template-columns: 1fr;
+    margin: 15px 4%;
+  }
+
+  .hero-image {
+    min-height: 270px;
+  }
+
+  .hero-content {
+    padding: 35px 25px;
+    text-align: center;
+    align-items: center;
+  }
+
+  .hero h2 {
+    font-size: 42px;
+  }
+
+  .category-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .category-card h3 {
+    font-size: 19px;
+  }
+
+  .section-title {
+    font-size: 23px;
+    letter-spacing: 2px;
+  }
+
+  .founder {
+    grid-template-columns: 1fr;
+  }
+
+  .founder-content {
+    padding: 30px 25px;
+    text-align: center;
+  }
+
+  .founder-photo img {
+    max-height: 420px;
+  }
+
+  .community h2,
+  .founder h2 {
+    font-size: 32px;
+  }
+
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+  html {
+    scroll-behavior: auto;
+  }
+
+  * {
+    transition: none !important;
+  }
+
+}
