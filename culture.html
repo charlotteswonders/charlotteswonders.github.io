@@ -1,0 +1,489 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Culture & Heritage | Charlotte’s Wonders</title>
+<link rel="stylesheet" href="style.css">
+
+<style>
+.culture-banner {
+  min-height: 350px;
+  background: linear-gradient(
+    rgba(30,25,20,0.25),
+    rgba(30,25,20,0.45)
+  ), url('images/african-culture.png') center/cover;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+  padding: 40px 20px;
+  margin: 25px 4%;
+  border-radius: 8px;
+}
+
+.culture-banner h2 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(40px, 6vw, 70px);
+  font-weight: 500;
+}
+
+.culture-banner p {
+  margin-top: 15px;
+  font-size: 15px;
+}
+
+.culture-intro {
+  max-width: 850px;
+  margin: auto;
+  padding: 35px 25px;
+  text-align: center;
+  line-height: 1.9;
+}
+
+.culture-collections {
+  padding: 25px 5% 45px;
+  text-align: center;
+}
+
+.culture-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  margin-top: 30px;
+}
+
+.culture-card {
+  background: white;
+  border: 1px solid #eadfd5;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.culture-card img {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+  display: block;
+}
+
+.culture-card-content {
+  padding: 25px 20px;
+}
+
+.culture-card h3 {
+  font-family: 'Cormorant Garamond', serif;
+  color: var(--deep-red);
+  font-size: 30px;
+  line-height: 1.2;
+  margin-bottom: 15px;
+}
+
+.culture-card p {
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.image-credit {
+  display: block;
+  padding: 8px;
+  font-size: 10px;
+  color: #756b65;
+}
+
+.coming-soon {
+  display: block;
+  margin-top: 20px;
+  color: var(--red);
+  font-size: 11px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.culture-quote {
+  background: var(--blush);
+  padding: 45px 25px;
+  margin: 15px 4%;
+  text-align: center;
+}
+
+.culture-quote blockquote {
+  font-family: 'Allura', cursive;
+  font-size: clamp(32px, 5vw, 48px);
+  color: var(--red);
+  line-height: 1.3;
+}
+
+.culture-community {
+  text-align: center;
+  padding: 50px 25px;
+  max-width: 850px;
+  margin: auto;
+}
+
+.culture-community p {
+  line-height: 1.8;
+  margin: 20px 0;
+}
+
+.culture-button {
+  display: inline-block;
+  background: var(--red);
+  color: white;
+  padding: 14px 25px;
+  text-decoration: none;
+  font-size: 12px;
+  letter-spacing: 1px;
+  border-radius: 4px;
+}
+
+@media (max-width: 850px) {
+  .culture-grid {
+    grid-template-columns: 1fr;
+    max-width: 550px;
+    margin: 30px auto;
+  }
+  .culture-banner {
+    min-height: 280px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="topbar">
+  <span
+    data-en="A JOURNAL OF MEANINGFUL LIVING"
+    data-fr="UN JOURNAL POUR UNE VIE INSPIRÉE">
+    A JOURNAL OF MEANINGFUL LIVING
+  </span>
+
+  <div class="language">
+    <button onclick="changeLanguage('en')">EN</button>
+    |
+    <button onclick="changeLanguage('fr')">FR</button>
+  </div>
+</div>
+
+<header class="brand">
+
+  <img src="images/Hibiscus.png"
+       class="brand-flower"
+       alt="Hibiscus">
+
+  <h1>Charlotte’s Wonders</h1>
+
+  <p class="categories"
+     data-en="CULTURE • FOOD • FAITH • LIFESTYLE • PURPOSE"
+     data-fr="CULTURE • CUISINE • FOI • ART DE VIVRE • VOCATION">
+    CULTURE • FOOD • FAITH • LIFESTYLE • PURPOSE
+  </p>
+
+  <p class="tagline"
+     data-en="Rooted in my heritage, open to the world."
+     data-fr="Ancrée dans mon héritage, ouverte sur le monde.">
+    Rooted in my heritage, open to the world.
+  </p>
+
+</header>
+
+<nav>
+  <a href="index.html"
+     data-en="Home" data-fr="Accueil">Home</a>
+
+  <a href="culture.html"
+     aria-current="page"
+     style="color:var(--red)"
+     data-en="Culture" data-fr="Culture">Culture</a>
+
+  <a href="food.html"
+     data-en="Food" data-fr="Cuisine">Food</a>
+
+  <a href="faith.html"
+     data-en="Faith" data-fr="Foi">Faith</a>
+
+  <a href="lifestyle.html"
+     data-en="Lifestyle" data-fr="Art de vivre">Lifestyle</a>
+
+  <a href="music.html"
+     data-en="Music" data-fr="Musique">Music</a>
+
+  <a href="innovation.html"
+     data-en="Innovation" data-fr="Innovation">Innovation</a>
+
+  <a href="humanity.html"
+     data-en="Humanity" data-fr="Humanité">Humanity</a>
+
+  <a href="about.html"
+     data-en="About" data-fr="À propos">About</a>
+
+  <a href="index.html#community"
+     data-en="Community" data-fr="Communauté">Community</a>
+</nav>
+
+<main>
+
+<section class="culture-banner">
+
+  <h2 data-en="Culture & Heritage"
+      data-fr="Culture & Patrimoine">
+    Culture & Heritage
+  </h2>
+
+  <p data-en="Celebrating our roots. Discovering the world."
+     data-fr="Célébrer nos racines. Découvrir le monde.">
+    Celebrating our roots. Discovering the world.
+  </p>
+
+</section>
+
+<p class="image-credit" style="text-align:center"
+   data-en="AI-generated landscape inspired by Gabon and the Ogooué River."
+   data-fr="Paysage généré par IA, inspiré du Gabon et du fleuve Ogooué.">
+  AI-generated landscape inspired by Gabon and the Ogooué River.
+</p>
+
+<section class="culture-intro">
+
+  <p class="eyebrow"
+     data-en="A JOURNEY THROUGH OUR ROOTS"
+     data-fr="UN VOYAGE AU CŒUR DE NOS RACINES">
+    A JOURNEY THROUGH OUR ROOTS
+  </p>
+
+  <h2 class="section-title"
+      data-en="The Beauty of Culture"
+      data-fr="La beauté de la culture">
+    The Beauty of Culture
+  </h2>
+
+  <p data-en="Culture is our identity, our memory and the wisdom passed from one generation to another. Through Charlotte’s Wonders, I invite you to discover my Gabonese heritage, particularly the Fang and Ndumu cultures, while exploring the richness and diversity of cultures around the world."
+     data-fr="La culture représente notre identité, notre mémoire et la sagesse transmise de génération en génération. À travers Charlotte’s Wonders, je vous invite à découvrir mon héritage gabonais, notamment les cultures Fang et Ndumu, tout en explorant la richesse et la diversité des cultures du monde.">
+    Culture is our identity, our memory and the wisdom
+    passed from one generation to another. Through
+    Charlotte’s Wonders, I invite you to discover my
+    Gabonese heritage, particularly the Fang and Ndumu
+    cultures, while exploring the richness and diversity
+    of cultures around the world.
+  </p>
+
+</section>
+
+<section class="culture-collections">
+
+  <h2 class="section-title"
+      data-en="EXPLORE OUR HERITAGE"
+      data-fr="EXPLOREZ NOTRE PATRIMOINE">
+    EXPLORE OUR HERITAGE
+  </h2>
+
+  <div class="culture-grid">
+
+    <!-- COLLECTION 1 -->
+
+    <article class="culture-card">
+
+      <img src="images/african-culture.png"
+           alt="AI-generated Gabonese forest and river landscape">
+
+      <span class="image-credit"
+            data-en="AI-generated illustration"
+            data-fr="Illustration générée par IA">
+        AI-generated illustration
+      </span>
+
+      <div class="culture-card-content">
+
+        <h3 data-en="African & Gabonese Culture"
+            data-fr="Culture africaine et gabonaise">
+          African & Gabonese Culture
+        </h3>
+
+        <p data-en="Discover African and Gabonese heritage through Fang and Ndumu traditions, languages, music, dances, ceremonies, history and natural treasures."
+           data-fr="Découvrez le patrimoine africain et gabonais à travers les traditions Fang et Ndumu, les langues, la musique, les danses, les cérémonies, l'histoire et les trésors naturels.">
+          Discover African and Gabonese heritage
+          through Fang and Ndumu traditions, languages,
+          music, dances, ceremonies, history and
+          natural treasures.
+        </p>
+
+        <span class="coming-soon"
+              data-en="Articles coming soon"
+              data-fr="Articles à venir">
+          Articles coming soon
+        </span>
+
+      </div>
+
+    </article>
+
+    <!-- COLLECTION 2 -->
+
+    <article class="culture-card">
+
+      <img src="images/ancestral-wisdom.png"
+           alt="Illustration of a grandmother sharing stories with children">
+
+      <span class="image-credit"
+            data-en="AI-generated illustration"
+            data-fr="Illustration générée par IA">
+        AI-generated illustration
+      </span>
+
+      <div class="culture-card-content">
+
+        <h3 data-en="Ancestral Wisdom"
+            data-fr="Sagesse ancestrale">
+          Ancestral Wisdom
+        </h3>
+
+        <p data-en="Explore ancestral stories, proverbs, oral traditions, family memories and timeless life lessons passed from generation to generation."
+           data-fr="Explorez les récits ancestraux, les proverbes, les traditions orales, les souvenirs familiaux et les leçons de vie intemporelles transmises de génération en génération.">
+          Explore ancestral stories, proverbs,
+          oral traditions, family memories and
+          timeless life lessons passed from
+          generation to generation.
+        </p>
+
+        <span class="coming-soon"
+              data-en="Articles coming soon"
+              data-fr="Articles à venir">
+          Articles coming soon
+        </span>
+
+      </div>
+
+    </article>
+
+    <!-- COLLECTION 3 -->
+
+    <article class="culture-card">
+
+      <img src="images/food.png"
+           alt="Traditional food with cassava leaves and plantains">
+
+      <span class="image-credit"
+            data-en="Illustrative food image"
+            data-fr="Image culinaire illustrative">
+        Illustrative food image
+      </span>
+
+      <div class="culture-card-content">
+
+        <h3 data-en="Food & Cultural Heritage"
+            data-fr="Cuisine et patrimoine culturel">
+          Food & Cultural Heritage
+        </h3>
+
+        <p data-en="Discover traditional ingredients, culinary customs, family meals and the cultural stories behind the dishes that connect us to our roots."
+           data-fr="Découvrez les ingrédients traditionnels, les coutumes culinaires, les repas familiaux et les histoires culturelles derrière les plats qui nous relient à nos racines.">
+          Discover traditional ingredients,
+          culinary customs, family meals and
+          the cultural stories behind the dishes
+          that connect us to our roots.
+        </p>
+
+        <span class="coming-soon"
+              data-en="Articles coming soon"
+              data-fr="Articles à venir">
+          Articles coming soon
+        </span>
+
+      </div>
+
+    </article>
+
+  </div>
+
+</section>
+
+<section class="culture-quote">
+
+  <blockquote
+    data-en="Our roots remind us where we come from. Our curiosity allows us to discover where we can go."
+    data-fr="Nos racines nous rappellent d'où nous venons. Notre curiosité nous permet de découvrir où nous pouvons aller.">
+    Our roots remind us where we come from.
+    Our curiosity allows us to discover where we can go.
+  </blockquote>
+
+  <p>— Charlotte’s Wonders</p>
+
+</section>
+
+<section class="culture-community">
+
+  <h2 class="section-title"
+      data-en="Culture Is Meant to Be Shared"
+      data-fr="La culture est faite pour être partagée">
+    Culture Is Meant to Be Shared
+  </h2>
+
+  <p data-en="Do you have a cultural story, a tradition, a proverb or knowledge you would love to share? Your voice and experiences are welcome here."
+     data-fr="Vous avez une histoire culturelle, une tradition, un proverbe ou un savoir à partager ? Votre voix et vos expériences sont les bienvenues ici.">
+    Do you have a cultural story, a tradition,
+    a proverb or knowledge you would love to share?
+    Your voice and experiences are welcome here.
+  </p>
+
+  <a class="culture-button"
+     href="index.html#community"
+     data-en="EXPLORE OUR COMMUNITY"
+     data-fr="DÉCOUVREZ NOTRE COMMUNAUTÉ">
+    EXPLORE OUR COMMUNITY
+  </a>
+
+</section>
+
+</main>
+
+<footer>
+
+  <h2>Charlotte’s Wonders</h2>
+
+  <p data-en="Discover. Share. Inspire. Grow."
+     data-fr="Découvrir. Partager. Inspirer. Grandir.">
+    Discover. Share. Inspire. Grow.
+  </p>
+
+  <div class="footer-links">
+
+    <a href="index.html"
+       data-en="Home" data-fr="Accueil">Home</a>
+
+    <a href="about.html"
+       data-en="About Me" data-fr="À propos">About Me</a>
+
+    <a href="index.html#community"
+       data-en="Community" data-fr="Communauté">Community</a>
+
+  </div>
+
+  <small>© 2026 Charlotte’s Wonders</small>
+
+</footer>
+
+<script>
+function changeLanguage(lang) {
+  document.documentElement.lang = lang;
+
+  document.querySelectorAll('[data-en][data-fr]')
+    .forEach(function(element) {
+      element.textContent =
+        element.getAttribute('data-' + lang);
+    });
+
+  localStorage.setItem('language', lang);
+}
+
+changeLanguage(
+  localStorage.getItem('language') === 'fr' ? 'fr' : 'en'
+);
+</script>
+
+</body>
+</html>
