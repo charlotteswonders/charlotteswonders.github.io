@@ -1,0 +1,481 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Food & Cuisine | Charlotte’s Wonders</title>
+<link rel="stylesheet" href="style.css">
+
+<style>
+.food-banner {
+  min-height: 350px;
+  background: linear-gradient(
+    rgba(30,25,20,0.25),
+    rgba(30,25,20,0.45)
+  ), url('images/food.png') center/cover;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+  padding: 40px 20px;
+  margin: 25px 4%;
+  border-radius: 8px;
+}
+
+.food-banner h2 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(40px, 6vw, 70px);
+  font-weight: 500;
+}
+
+.food-banner p {
+  margin-top: 15px;
+  font-size: 15px;
+}
+
+.food-intro {
+  max-width: 850px;
+  margin: auto;
+  padding: 35px 25px;
+  text-align: center;
+  line-height: 1.9;
+}
+
+.food-collections {
+  padding: 25px 5% 45px;
+  text-align: center;
+}
+
+.food-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  margin-top: 30px;
+}
+
+.food-card {
+  background: white;
+  border: 1px solid #eadfd5;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.food-card img {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+
+.food-card-content {
+  padding: 25px 20px;
+}
+
+.food-card h3 {
+  font-family: 'Cormorant Garamond', serif;
+  color: var(--deep-red);
+  font-size: 30px;
+  line-height: 1.2;
+  margin-bottom: 15px;
+}
+
+.food-card p {
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.coming-soon {
+  display: block;
+  margin-top: 20px;
+  color: var(--red);
+  font-size: 11px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.image-credit {
+  font-size: 10px;
+  color: #756b65;
+  text-align: center;
+  padding: 8px;
+}
+
+.food-quote {
+  background: var(--blush);
+  padding: 45px 25px;
+  margin: 15px 4%;
+  text-align: center;
+}
+
+.food-quote blockquote {
+  font-family: 'Allura', cursive;
+  font-size: clamp(32px, 5vw, 48px);
+  color: var(--red);
+  line-height: 1.3;
+}
+
+.food-community {
+  text-align: center;
+  padding: 50px 25px;
+  max-width: 850px;
+  margin: auto;
+}
+
+.food-community p {
+  line-height: 1.8;
+  margin: 20px 0;
+}
+
+.food-button {
+  display: inline-block;
+  background: var(--red);
+  color: white;
+  padding: 14px 25px;
+  text-decoration: none;
+  font-size: 12px;
+  letter-spacing: 1px;
+  border-radius: 4px;
+}
+
+@media (max-width: 850px) {
+  .food-grid {
+    grid-template-columns: 1fr;
+    max-width: 550px;
+    margin: 30px auto;
+  }
+
+  .food-banner {
+    min-height: 280px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="topbar">
+
+  <span
+    data-en="A JOURNAL OF MEANINGFUL LIVING"
+    data-fr="UN JOURNAL POUR UNE VIE INSPIRÉE">
+    A JOURNAL OF MEANINGFUL LIVING
+  </span>
+
+  <div class="language">
+    <button onclick="changeLanguage('en')">EN</button>
+    |
+    <button onclick="changeLanguage('fr')">FR</button>
+  </div>
+
+</div>
+
+<header class="brand">
+
+  <img src="images/Hibiscus.png"
+       class="brand-flower"
+       alt="Hibiscus">
+
+  <h1>Charlotte’s Wonders</h1>
+
+  <p class="categories"
+     data-en="CULTURE • FOOD • FAITH • LIFESTYLE • PURPOSE"
+     data-fr="CULTURE • CUISINE • FOI • ART DE VIVRE • VOCATION">
+    CULTURE • FOOD • FAITH • LIFESTYLE • PURPOSE
+  </p>
+
+  <p class="tagline"
+     data-en="Rooted in my heritage, open to the world."
+     data-fr="Ancrée dans mon héritage, ouverte sur le monde.">
+    Rooted in my heritage, open to the world.
+  </p>
+
+</header>
+
+<nav>
+
+  <a href="index.html"
+     data-en="Home" data-fr="Accueil">Home</a>
+
+  <a href="culture.html"
+     data-en="Culture" data-fr="Culture">Culture</a>
+
+  <a href="food.html"
+     aria-current="page"
+     style="color:var(--red)"
+     data-en="Food" data-fr="Cuisine">Food</a>
+
+  <a href="faith.html"
+     data-en="Faith" data-fr="Foi">Faith</a>
+
+  <a href="lifestyle.html"
+     data-en="Lifestyle" data-fr="Art de vivre">Lifestyle</a>
+
+  <a href="music.html"
+     data-en="Music" data-fr="Musique">Music</a>
+
+  <a href="innovation.html"
+     data-en="Innovation" data-fr="Innovation">Innovation</a>
+
+  <a href="humanity.html"
+     data-en="Humanity" data-fr="Humanité">Humanity</a>
+
+  <a href="about.html"
+     data-en="About" data-fr="À propos">About</a>
+
+  <a href="index.html#community"
+     data-en="Community" data-fr="Communauté">Community</a>
+
+</nav>
+
+<main>
+
+<section class="food-banner">
+
+  <h2 data-en="Food & Cuisine"
+      data-fr="Cuisine & Gastronomie">
+    Food & Cuisine
+  </h2>
+
+  <p data-en="A taste of home. A world of flavors."
+     data-fr="Un goût de chez nous. Un monde de saveurs.">
+    A taste of home. A world of flavors.
+  </p>
+
+</section>
+
+<p class="image-credit"
+   data-en="AI-generated banner illustration"
+   data-fr="Illustration de couverture générée par IA">
+  AI-generated banner illustration
+</p>
+
+<section class="food-intro">
+
+  <p class="eyebrow"
+     data-en="A JOURNEY THROUGH FLAVORS"
+     data-fr="UN VOYAGE AU CŒUR DES SAVEURS">
+    A JOURNEY THROUGH FLAVORS
+  </p>
+
+  <h2 class="section-title"
+      data-en="Food, Memories & Discoveries"
+      data-fr="Cuisine, souvenirs et découvertes">
+    Food, Memories & Discoveries
+  </h2>
+
+  <p data-en="Food is more than nourishment. It brings people together, preserves traditions and creates unforgettable memories. Through Charlotte’s Wonders, I invite you to discover the richness of Gabonese cuisine, explore flavors from around the world and discover ingredients and recipes that inspire me."
+     data-fr="La cuisine est bien plus qu'une source de nourriture. Elle rassemble, préserve les traditions et crée des souvenirs inoubliables. À travers Charlotte’s Wonders, je vous invite à découvrir la richesse de la cuisine gabonaise, à explorer les saveurs du monde et à découvrir les ingrédients et les recettes qui m'inspirent.">
+    Food is more than nourishment. It brings people
+    together, preserves traditions and creates
+    unforgettable memories. Through Charlotte’s Wonders,
+    I invite you to discover the richness of Gabonese
+    cuisine, explore flavors from around the world
+    and discover ingredients and recipes that inspire me.
+  </p>
+
+</section>
+
+<section class="food-collections">
+
+  <h2 class="section-title"
+      data-en="EXPLORE OUR CULINARY WORLD"
+      data-fr="EXPLOREZ NOTRE UNIVERS CULINAIRE">
+    EXPLORE OUR CULINARY WORLD
+  </h2>
+
+  <div class="food-grid">
+
+    <!-- COLLECTION 1 -->
+
+    <article class="food-card">
+
+      <img src="images/vers-de-palmier.jpeg"
+           alt="Traditional Gabonese meal"
+           loading="lazy">
+
+      <div class="food-card-content">
+
+        <h3 data-en="Traditional Gabonese Cuisine"
+            data-fr="Cuisine traditionnelle gabonaise">
+          Traditional Gabonese Cuisine
+        </h3>
+
+        <p data-en="Discover authentic Gabonese dishes, Fang and Ndumu culinary traditions, family recipes, traditional cooking methods and the meals that remind me of home."
+           data-fr="Découvrez les plats authentiques du Gabon, les traditions culinaires Fang et Ndumu, les recettes familiales, les méthodes de préparation traditionnelles et les repas qui me rappellent mes racines.">
+          Discover authentic Gabonese dishes,
+          Fang and Ndumu culinary traditions,
+          family recipes, traditional cooking methods
+          and the meals that remind me of home.
+        </p>
+
+        <span class="coming-soon"
+              data-en="Recipes and articles coming soon"
+              data-fr="Recettes et articles à venir">
+          Recipes and articles coming soon
+        </span>
+
+      </div>
+
+    </article>
+
+    <!-- COLLECTION 2 -->
+
+    <article class="food-card">
+
+      <img src="images/aubergines-crevettes.jpeg"
+           alt="Eggplant and shrimp dish"
+           loading="lazy">
+
+      <div class="food-card-content">
+
+        <h3 data-en="Flavors Around the World"
+            data-fr="Saveurs du monde">
+          Flavors Around the World
+        </h3>
+
+        <p data-en="Explore French cuisine, African flavors, international dishes and my favorite recipes inspired by culinary traditions from around the world."
+           data-fr="Explorez la cuisine française, les saveurs africaines, les plats internationaux et mes recettes préférées inspirées des traditions culinaires du monde.">
+          Explore French cuisine, African flavors,
+          international dishes and my favorite
+          recipes inspired by culinary traditions
+          from around the world.
+        </p>
+
+        <span class="coming-soon"
+              data-en="Recipes and articles coming soon"
+              data-fr="Recettes et articles à venir">
+          Recipes and articles coming soon
+        </span>
+
+      </div>
+
+    </article>
+
+    <!-- COLLECTION 3 -->
+
+    <article class="food-card">
+
+      <img src="images/manioc.jpeg"
+           alt="Traditional cassava preparation wrapped in leaves"
+           loading="lazy">
+
+      <div class="food-card-content">
+
+        <h3 data-en="Ingredients & Culinary Discoveries"
+            data-fr="Ingrédients et découvertes culinaires">
+          Ingredients & Culinary Discoveries
+        </h3>
+
+        <p data-en="Discover cassava, plantains, palm oil, nkumu, safou, traditional vegetables, herbs, spices and fascinating ingredients from different cultures."
+           data-fr="Découvrez le manioc, les bananes plantains, l'huile de palme, le nkumu, le safou, les légumes traditionnels, les herbes, les épices et les ingrédients fascinants de différentes cultures.">
+          Discover cassava, plantains, palm oil,
+          nkumu, safou, traditional vegetables,
+          herbs, spices and fascinating ingredients
+          from different cultures.
+        </p>
+
+        <span class="coming-soon"
+              data-en="Discoveries coming soon"
+              data-fr="Découvertes à venir">
+          Discoveries coming soon
+        </span>
+
+      </div>
+
+    </article>
+
+  </div>
+
+</section>
+
+<section class="food-quote">
+
+  <blockquote
+    data-en="Every dish carries a story, every flavor holds a memory, and every shared meal brings us closer."
+    data-fr="Chaque plat raconte une histoire, chaque saveur évoque un souvenir et chaque repas partagé nous rapproche.">
+    Every dish carries a story, every flavor holds
+    a memory, and every shared meal brings us closer.
+  </blockquote>
+
+  <p>— Charlotte’s Wonders</p>
+
+</section>
+
+<section class="food-community">
+
+  <h2 class="section-title"
+      data-en="Let's Share Our Flavors"
+      data-fr="Partageons nos saveurs">
+    Let's Share Our Flavors
+  </h2>
+
+  <p data-en="Do you have a family recipe, a traditional dish or a culinary discovery you would love to share? I would love to discover your favorite flavors and the stories behind them."
+     data-fr="Vous avez une recette familiale, un plat traditionnel ou une découverte culinaire à partager ? J'aimerais découvrir vos saveurs préférées et les histoires qui les accompagnent.">
+    Do you have a family recipe, a traditional dish
+    or a culinary discovery you would love to share?
+    I would love to discover your favorite flavors
+    and the stories behind them.
+  </p>
+
+  <a class="food-button"
+     href="index.html#community"
+     data-en="EXPLORE OUR COMMUNITY"
+     data-fr="DÉCOUVREZ NOTRE COMMUNAUTÉ">
+    EXPLORE OUR COMMUNITY
+  </a>
+
+</section>
+
+</main>
+
+<footer>
+
+  <h2>Charlotte’s Wonders</h2>
+
+  <p data-en="Discover. Share. Inspire. Grow."
+     data-fr="Découvrir. Partager. Inspirer. Grandir.">
+    Discover. Share. Inspire. Grow.
+  </p>
+
+  <div class="footer-links">
+
+    <a href="index.html"
+       data-en="Home" data-fr="Accueil">Home</a>
+
+    <a href="about.html"
+       data-en="About Me" data-fr="À propos">About Me</a>
+
+    <a href="index.html#community"
+       data-en="Community" data-fr="Communauté">Community</a>
+
+  </div>
+
+  <small>© 2026 Charlotte’s Wonders</small>
+
+</footer>
+
+<script>
+function changeLanguage(lang) {
+  document.documentElement.lang = lang;
+
+  document.querySelectorAll('[data-en][data-fr]')
+    .forEach(function(element) {
+      element.textContent =
+        element.getAttribute('data-' + lang);
+    });
+
+  localStorage.setItem('language', lang);
+}
+
+changeLanguage(
+  localStorage.getItem('language') === 'fr' ? 'fr' : 'en'
+);
+</script>
+
+</body>
+</html>
