@@ -101,7 +101,7 @@
 
 .faith-grid {
   display: grid;
-  grid-template-columns: repeat(3,1fr);
+  grid-template-columns: repeat(3,minmax(0,1fr));
   gap: 25px;
   margin-top: 30px;
 }
@@ -152,92 +152,73 @@
   letter-spacing: 1px;
   text-transform: uppercase;
 }
-<!-- THE PASTOR'S CORNER -->
 
-<section class="pastor-corner" id="pastor"
-style="max-width:950px;margin:25px auto;padding:25px 20px;">
+/* COMPACT PASTOR'S CORNER */
 
-  <h2 class="faith-title"
-  data-en="The Pastor’s Corner"
-  data-fr="Le coin du pasteur">
-  The Pastor’s Corner
-  </h2>
+.pastor-corner {
+  box-sizing: border-box;
+  max-width: 850px;
+  width: 92%;
+  margin: 25px auto;
+  padding: 22px;
+  background: var(--cream);
+  border: 1px solid #dedfd4;
+  border-radius: 10px;
+  text-align: center;
+}
 
-  <p style="font-style:italic;color:var(--dark-sage)"
-  data-en="Faith, wisdom and encouragement."
-  data-fr="Foi, sagesse et encouragement.">
-  Faith, wisdom and encouragement.
-  </p>
+.pastor-corner h2 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 32px;
+  color: var(--dark-sage);
+  margin: 5px 0;
+}
 
-  <div class="interactive-grid" style="margin-top:20px;gap:15px;">
+.pastor-subtitle {
+  font-size: 13px;
+  font-style: italic;
+  color: var(--dark-sage);
+}
 
-    <article class="interactive-card" style="padding:20px;">
+.pastor-grid {
+  display: grid;
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  gap: 15px;
+  margin-top: 20px;
+}
 
-      <h3 data-en="Ask the Pastor"
-      data-fr="Posez votre question au pasteur">
-      Ask the Pastor
-      </h3>
+.pastor-card {
+  padding: 18px;
+  border-radius: 8px;
+  background: var(--soft-sage);
+  border: 1px solid #dce5d5;
+}
 
-      <p data-en="Have a spiritual question? Share what is on your heart."
-      data-fr="Une question spirituelle ? Partagez ce que vous avez sur le cœur.">
-      Have a spiritual question?
-      Share what is on your heart.
-      </p>
+.pastor-card:nth-child(2) {
+  background: #fbeef0;
+  border-color: #efdee2;
+}
 
-      <textarea class="faith-input"
-      style="min-height:85px;"
-      aria-label="Question for the pastor"
-      data-placeholder-en="Write your question here..."
-      data-placeholder-fr="Écrivez votre question ici..."
-      placeholder="Write your question here..."></textarea>
+.pastor-card h3 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 25px;
+  color: var(--dark-sage);
+  margin: 5px 0 10px;
+}
 
-      <button class="faith-button" disabled
-      data-en="Send Question"
-      data-fr="Envoyer ma question">
-      Send Question
-      </button>
+.pastor-card p {
+  font-size: 12px;
+  line-height: 1.7;
+}
 
-      <p class="private-note"
-      data-en="Question submissions will open soon. Please do not enter sensitive personal information."
-      data-fr="L’envoi de questions sera bientôt disponible. Veuillez ne pas saisir d’informations personnelles sensibles.">
-      Question submissions will open soon.
-      Please do not enter sensitive personal information.
-      </p>
+.pastor-card .faith-input {
+  min-height: 75px;
+  margin: 8px 0;
+}
 
-    </article>
-
-    <article class="interactive-card" style="padding:20px;">
-
-      <h3 data-en="Connect With Us"
-      data-fr="Restons en contact">
-      Connect With Us
-      </h3>
-
-      <p data-en="Connect directly with our pastor for spiritual guidance, prayer and encouragement."
-      data-fr="Échangez directement avec notre pasteur pour des conseils spirituels, la prière et des encouragements.">
-      Connect directly with our pastor for spiritual guidance,
-      prayer and encouragement.
-      </p>
-
-      <button class="faith-button" disabled
-      data-en="Contact the Pastor"
-      data-fr="Contacter le pasteur">
-      Contact the Pastor
-      </button>
-
-      <p class="private-note"
-      data-en="Contact information coming soon."
-      data-fr="Coordonnées bientôt disponibles.">
-      Contact information coming soon.
-      </p>
-
-    </article>
-
-  </div>
-
-</section>
-
-
+.pastor-card .faith-button {
+  font-size: 11px;
+  padding: 10px 16px;
 }
 
 .faith-interactive {
@@ -247,7 +228,7 @@ style="max-width:950px;margin:25px auto;padding:25px 20px;">
 
 .interactive-grid {
   display: grid;
-  grid-template-columns: repeat(2,1fr);
+  grid-template-columns: repeat(2,minmax(0,1fr));
   gap: 25px;
   margin-top: 30px;
 }
@@ -279,7 +260,6 @@ style="max-width:950px;margin:25px auto;padding:25px 20px;">
 .faith-input {
   box-sizing: border-box;
   width: 100%;
-  max-width: 700px;
   min-height: 125px;
   padding: 15px;
   margin: 15px auto;
@@ -346,8 +326,7 @@ style="max-width:950px;margin:25px auto;padding:25px 20px;">
 
 @media(max-width:850px) {
   .faith-grid,
-  .interactive-grid,
-  .pastor-links {
+  .interactive-grid {
     grid-template-columns: 1fr;
     max-width: 550px;
     margin-left: auto;
@@ -360,6 +339,12 @@ style="max-width:950px;margin:25px auto;padding:25px 20px;">
 
   .faith-card img {
     height: 260px;
+  }
+}
+
+@media(max-width:600px) {
+  .pastor-grid {
+    grid-template-columns: 1fr;
   }
 }
 </style>
@@ -607,133 +592,85 @@ AI-generated illustration
   </div>
 </section>
 
-<!-- THE PASTOR'S CORNER -->
+<!-- COMPACT PASTOR'S CORNER -->
 
 <section class="pastor-corner" id="pastor">
 
-  <span class="faith-eyebrow"
-  data-en="FAITH • WISDOM • GUIDANCE"
-  data-fr="FOI • SAGESSE • ACCOMPAGNEMENT">
-  FAITH • WISDOM • GUIDANCE
-  </span>
-
-  <h2 class="faith-title"
-  data-en="The Pastor’s Corner"
+  <h2 data-en="The Pastor’s Corner"
   data-fr="Le coin du pasteur">
   The Pastor’s Corner
   </h2>
 
-  <p style="font-style:italic;color:var(--dark-sage)"
-  data-en="Guidance rooted in Scripture, shared with love and compassion."
-  data-fr="Des conseils ancrés dans les Écritures, partagés avec amour et compassion.">
-  Guidance rooted in Scripture, shared with love and compassion.
+  <p class="pastor-subtitle"
+  data-en="Faith, wisdom and encouragement."
+  data-fr="Foi, sagesse et encouragement.">
+  Faith, wisdom and encouragement.
   </p>
 
-  <p class="pastor-description"
-  data-en="I am delighted to dedicate this corner to spiritual guidance and meaningful conversations. My father, a pastor, will contribute biblical wisdom, encouragement and responses to selected questions. My mother may also join us in sharing encouragement, personal reflections and words of wisdom."
-  data-fr="Je suis heureuse de consacrer cet espace à l’accompagnement spirituel et aux échanges enrichissants. Mon père, pasteur, partagera des enseignements bibliques, des encouragements et des réponses à certaines questions. Ma mère pourra également nous rejoindre pour partager des encouragements, des réflexions personnelles et des paroles de sagesse.">
-  I am delighted to dedicate this corner to spiritual guidance
-  and meaningful conversations. My father, a pastor, will
-  contribute biblical wisdom, encouragement and responses
-  to selected questions. My mother may also join us in sharing
-  encouragement, personal reflections and words of wisdom.
-  </p>
+  <div class="pastor-grid">
 
-  <div class="pastor-links">
+    <article class="pastor-card">
 
-    <div class="pastor-link">
-      <h3 data-en="A Pastor’s Advice"
-      data-fr="Les conseils du pasteur">
-      A Pastor’s Advice
+      <h3 data-en="Ask the Pastor"
+      data-fr="Posez votre question au pasteur">
+      Ask the Pastor
       </h3>
 
-      <p data-en="Biblical answers, spiritual guidance and thoughtful articles addressing life's questions."
-      data-fr="Des réponses bibliques, des conseils spirituels et des articles consacrés aux questions de la vie.">
-      Biblical answers, spiritual guidance and thoughtful
-      articles addressing life's questions.
+      <p data-en="Have a spiritual question? Share what is on your heart."
+      data-fr="Une question spirituelle ? Partagez ce que vous avez sur le cœur.">
+      Have a spiritual question?
+      Share what is on your heart.
       </p>
 
-      <span class="coming-soon"
-      data-en="Coming soon"
-      data-fr="Prochainement">
-      Coming soon
-      </span>
-    </div>
+      <textarea class="faith-input"
+      aria-label="Question for the pastor"
+      data-placeholder-en="Write your question here..."
+      data-placeholder-fr="Écrivez votre question ici..."
+      placeholder="Write your question here..."></textarea>
 
-    <div class="pastor-link">
-      <h3 data-en="Watch & Listen"
-      data-fr="Regarder et écouter">
-      Watch & Listen
-      </h3>
+      <button class="faith-button" disabled
+      data-en="Send Question"
+      data-fr="Envoyer ma question">
+      Send Question
+      </button>
 
-      <p data-en="Discover sermons, biblical teachings and messages of encouragement through our pastor's YouTube channel."
-      data-fr="Découvrez des prédications, des enseignements bibliques et des messages d’encouragement sur la chaîne YouTube de notre pasteur.">
-      Discover sermons, biblical teachings and messages
-      of encouragement through our pastor's YouTube channel.
+      <p class="private-note"
+      data-en="Submissions opening soon. Please do not enter sensitive personal information."
+      data-fr="Envoi bientôt disponible. Veuillez ne pas saisir d’informations personnelles sensibles.">
+      Submissions opening soon.
+      Please do not enter sensitive personal information.
       </p>
 
-      <span class="coming-soon"
-      data-en="YouTube link coming soon"
-      data-fr="Lien YouTube à venir">
-      YouTube link coming soon
-      </span>
-    </div>
+    </article>
 
-    <div class="pastor-link">
+    <article class="pastor-card">
+
       <h3 data-en="Connect With Us"
       data-fr="Restons en contact">
       Connect With Us
       </h3>
 
-      <p data-en="A space for pastoral contact, encouragement and future conversations with our family contributors."
-      data-fr="Un espace de contact pastoral, d’encouragement et de futurs échanges avec nos contributeurs familiaux.">
-      A space for pastoral contact, encouragement and
-      future conversations with our family contributors.
+      <p data-en="Connect directly with our pastor for spiritual guidance, prayer and encouragement."
+      data-fr="Échangez directement avec notre pasteur pour des conseils spirituels, la prière et des encouragements.">
+      Connect directly with our pastor for spiritual guidance,
+      prayer and encouragement.
       </p>
 
-      <span class="coming-soon"
-      data-en="Contact details coming soon"
-      data-fr="Coordonnées à venir">
-      Contact details coming soon
-      </span>
-    </div>
+      <button class="faith-button" disabled
+      data-en="Contact the Pastor"
+      data-fr="Contacter le pasteur">
+      Contact the Pastor
+      </button>
+
+      <p class="private-note"
+      data-en="Contact information coming soon."
+      data-fr="Coordonnées bientôt disponibles.">
+      Contact information coming soon.
+      </p>
+
+    </article>
 
   </div>
-
-  <h3 class="faith-title"
-  data-en="Ask the Pastor"
-  data-fr="Posez votre question au pasteur">
-  Ask the Pastor
-  </h3>
-
-  <p data-en="Do you have a question about faith, prayer, relationships, family or spiritual growth?"
-  data-fr="Avez-vous une question sur la foi, la prière, les relations, la famille ou la croissance spirituelle ?">
-  Do you have a question about faith, prayer,
-  relationships, family or spiritual growth?
-  </p>
-
-  <textarea class="faith-input" disabled
-  aria-label="Pastoral question"
-  data-placeholder-en="Question submissions will open soon..."
-  data-placeholder-fr="L’envoi de questions sera bientôt disponible..."
-  placeholder="Question submissions will open soon..."></textarea>
-
-  <br>
-
-  <button class="faith-button" disabled
-  data-en="Submit a Question — Coming Soon"
-  data-fr="Envoyer une question — Prochainement">
-  Submit a Question — Coming Soon
-  </button>
-
-  <p class="private-note"
-  data-en="Future submissions will be reviewed privately. Questions will only be published with your permission. Pastoral guidance does not replace professional medical, legal or mental health care."
-  data-fr="Les futures questions seront examinées en privé. Elles ne seront publiées qu’avec votre autorisation. L’accompagnement pastoral ne remplace pas les soins médicaux, juridiques ou psychologiques professionnels.">
-  Future submissions will be reviewed privately.
-  Questions will only be published with your permission.
-  Pastoral guidance does not replace professional medical,
-  legal or mental health care.
-  </p>
 
 </section>
 
