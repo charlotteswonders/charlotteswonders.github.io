@@ -1,0 +1,1140 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Faith & Spirituality | Charlotte’s Wonders</title>
+<link rel="stylesheet" href="style.css">
+
+<style>
+:root {
+  --sage: #849477;
+  --dark-sage: #526449;
+  --soft-sage: #edf1e8;
+  --cream: #fffdf7;
+}
+
+.faith-banner {
+  min-height: 350px;
+  margin: 25px 4%;
+  border-radius: 10px;
+  background: linear-gradient(rgba(30,35,25,.25),rgba(30,35,25,.45)),
+  url('images/faith.png') center/cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+  padding: 30px;
+}
+
+.faith-banner h2 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(40px,6vw,70px);
+  margin: 0 0 15px;
+  color: white;
+}
+
+.faith-banner p {
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.faith-intro {
+  max-width: 850px;
+  margin: auto;
+  padding: 40px 25px;
+  text-align: center;
+  line-height: 1.9;
+}
+
+.faith-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(30px,4vw,44px);
+  color: var(--dark-sage);
+  margin: 12px 0;
+}
+
+.faith-eyebrow {
+  font-size: 11px;
+  letter-spacing: 3px;
+  color: var(--dark-sage);
+  text-transform: uppercase;
+}
+
+.scripture-box {
+  background: var(--soft-sage);
+  margin: 15px 4%;
+  padding: 45px 25px;
+  text-align: center;
+  border-radius: 10px;
+  border: 1px solid #dce5d5;
+}
+
+.scripture-verse {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(25px,4vw,36px);
+  color: var(--dark-sage);
+  line-height: 1.5;
+  max-width: 800px;
+  margin: 25px auto;
+}
+
+.scripture-reference {
+  font-size: 13px;
+  letter-spacing: 1px;
+  font-weight: bold;
+}
+
+.scripture-reflection {
+  max-width: 650px;
+  margin: 20px auto 0;
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.faith-collections {
+  padding: 40px 5%;
+  text-align: center;
+}
+
+.faith-grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 25px;
+  margin-top: 30px;
+}
+
+.faith-card {
+  background: white;
+  border: 1px solid #e4e6dc;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0,0,0,.04);
+}
+
+.faith-card img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  display: block;
+}
+
+.faith-card-content {
+  padding: 25px 20px;
+}
+
+.faith-card h3 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 30px;
+  line-height: 1.2;
+  color: var(--dark-sage);
+}
+
+.faith-card p {
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+.faith-small {
+  display: block;
+  font-size: 10px;
+  color: #756b65;
+  margin-top: 10px;
+}
+
+.coming-soon {
+  display: block;
+  margin-top: 20px;
+  color: var(--dark-sage);
+  font-size: 11px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.pastor-corner {
+  background: var(--cream);
+  border: 1px solid #dedfd4;
+  border-radius: 12px;
+  margin: 25px 4%;
+  padding: 45px 25px;
+  text-align: center;
+}
+
+.pastor-description {
+  max-width: 750px;
+  margin: 20px auto;
+  line-height: 1.9;
+}
+
+.pastor-links {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 15px;
+  max-width: 950px;
+  margin: 30px auto;
+}
+
+.pastor-link {
+  background: white;
+  border: 1px solid #e1e5da;
+  padding: 25px 15px;
+  border-radius: 8px;
+}
+
+.pastor-link h3 {
+  font-family: 'Cormorant Garamond', serif;
+  color: var(--dark-sage);
+  font-size: 24px;
+}
+
+.pastor-link p {
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.faith-interactive {
+  padding: 35px 5%;
+  text-align: center;
+}
+
+.interactive-grid {
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  gap: 25px;
+  margin-top: 30px;
+}
+
+.interactive-card {
+  background: var(--soft-sage);
+  border: 1px solid #dce5d5;
+  border-radius: 10px;
+  padding: 30px 25px;
+}
+
+.interactive-card:nth-child(even) {
+  background: #fbeef0;
+  border-color: #efdee2;
+}
+
+.interactive-card h3 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 30px;
+  color: var(--dark-sage);
+  margin: 12px 0;
+}
+
+.interactive-card p {
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.faith-input {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 700px;
+  min-height: 125px;
+  padding: 15px;
+  margin: 15px auto;
+  border: 1px solid #d4dbcc;
+  border-radius: 6px;
+  background: white;
+  font-family: inherit;
+  font-size: 14px;
+  resize: vertical;
+  color: #493d39;
+}
+
+.faith-button {
+  display: inline-block;
+  background: var(--dark-sage);
+  color: white;
+  border: none;
+  border-radius: 4px;
+  padding: 13px 24px;
+  font-family: inherit;
+  font-size: 12px;
+  letter-spacing: .5px;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.faith-button:hover {
+  background: #40533a;
+}
+
+.faith-button:disabled {
+  background: #a3ada0;
+  cursor: not-allowed;
+}
+
+.private-note {
+  font-size: 11px !important;
+  color: #686b62;
+  line-height: 1.7;
+}
+
+.faith-quote {
+  background: #fbeef0;
+  margin: 25px 4%;
+  padding: 45px 25px;
+  text-align: center;
+  border-radius: 8px;
+}
+
+.faith-quote p {
+  font-family: 'Allura', cursive;
+  font-size: clamp(32px,5vw,48px);
+  color: var(--red);
+  margin: 0;
+}
+
+.faith-community {
+  max-width: 850px;
+  margin: auto;
+  padding: 45px 25px;
+  text-align: center;
+  line-height: 1.9;
+}
+
+@media(max-width:850px) {
+  .faith-grid,
+  .interactive-grid,
+  .pastor-links {
+    grid-template-columns: 1fr;
+    max-width: 550px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .faith-banner {
+    min-height: 280px;
+  }
+
+  .faith-card img {
+    height: 260px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="topbar">
+  <span data-en="A JOURNAL OF MEANINGFUL LIVING"
+  data-fr="UN JOURNAL POUR UNE VIE INSPIRÉE">
+  A JOURNAL OF MEANINGFUL LIVING
+  </span>
+
+  <div class="language">
+    <button onclick="changeLanguage('en')">EN</button> |
+    <button onclick="changeLanguage('fr')">FR</button>
+  </div>
+</div>
+
+<header class="brand">
+  <img src="images/Hibiscus.png" class="brand-flower" alt="Hibiscus">
+
+  <h1>Charlotte’s Wonders</h1>
+
+  <p class="categories"
+  data-en="CULTURE • FOOD • FAITH • LIFESTYLE • PURPOSE"
+  data-fr="CULTURE • CUISINE • FOI • ART DE VIVRE • VOCATION">
+  CULTURE • FOOD • FAITH • LIFESTYLE • PURPOSE
+  </p>
+
+  <p class="tagline"
+  data-en="Rooted in my heritage, open to the world."
+  data-fr="Ancrée dans mon héritage, ouverte sur le monde.">
+  Rooted in my heritage, open to the world.
+  </p>
+</header>
+
+<nav>
+  <a href="index.html" data-en="Home" data-fr="Accueil">Home</a>
+  <a href="culture.html" data-en="Culture" data-fr="Culture">Culture</a>
+  <a href="food.html" data-en="Food" data-fr="Cuisine">Food</a>
+  <a href="faith.html" aria-current="page" style="color:var(--red)"
+  data-en="Faith" data-fr="Foi">Faith</a>
+  <a href="lifestyle.html" data-en="Lifestyle" data-fr="Art de vivre">Lifestyle</a>
+  <a href="music.html" data-en="Music" data-fr="Musique">Music</a>
+  <a href="innovation.html" data-en="Innovation" data-fr="Innovation">Innovation</a>
+  <a href="humanity.html" data-en="Humanity" data-fr="Humanité">Humanity</a>
+  <a href="about.html" data-en="About" data-fr="À propos">About</a>
+  <a href="index.html#community" data-en="Community" data-fr="Communauté">Community</a>
+</nav>
+
+<main>
+
+<!-- FAITH BANNER -->
+
+<section class="faith-banner">
+  <div>
+    <h2 data-en="Faith & Spirituality"
+    data-fr="Foi et Spiritualité">
+    Faith & Spirituality
+    </h2>
+
+    <p data-en="Come as you are. Find peace. Grow in faith."
+    data-fr="Venez tels que vous êtes. Trouvez la paix. Grandissez dans la foi.">
+    Come as you are. Find peace. Grow in faith.
+    </p>
+  </div>
+</section>
+
+<small class="faith-small" style="text-align:center"
+data-en="AI-generated illustration"
+data-fr="Illustration générée par intelligence artificielle">
+AI-generated illustration
+</small>
+
+<!-- WELCOME -->
+
+<section class="faith-intro">
+
+  <span class="faith-eyebrow"
+  data-en="A MOMENT OF PEACE"
+  data-fr="UN MOMENT DE PAIX">
+  A MOMENT OF PEACE
+  </span>
+
+  <h2 class="faith-title"
+  data-en="Welcome to a place of peace and hope"
+  data-fr="Bienvenue dans un espace de paix et d’espérance">
+  Welcome to a place of peace and hope
+  </h2>
+
+  <p data-en="Faith is a journey of love, patience, humility and growth. This space is dedicated to discovering God's Word, finding encouragement in difficult seasons, celebrating His blessings and growing together in faith. Wherever you are in your spiritual journey, you are welcome here."
+  data-fr="La foi est un chemin d’amour, de patience, d’humilité et de croissance. Cet espace est consacré à la découverte de la Parole de Dieu, à l’encouragement dans les moments difficiles, à la célébration de Ses bénédictions et à notre croissance spirituelle commune. Où que vous en soyez dans votre cheminement spirituel, vous êtes les bienvenus ici.">
+  Faith is a journey of love, patience, humility and growth.
+  This space is dedicated to discovering God's Word,
+  finding encouragement in difficult seasons,
+  celebrating His blessings and growing together in faith.
+  Wherever you are in your spiritual journey,
+  you are welcome here.
+  </p>
+</section>
+
+<!-- DAILY SCRIPTURE -->
+
+<section class="scripture-box">
+
+  <span class="faith-eyebrow"
+  data-en="DAILY ENCOURAGEMENT"
+  data-fr="ENCOURAGEMENT DU JOUR">
+  DAILY ENCOURAGEMENT
+  </span>
+
+  <h2 class="faith-title"
+  data-en="Verse of the Day"
+  data-fr="Verset du jour">
+  Verse of the Day
+  </h2>
+
+  <p id="daily-verse" class="scripture-verse"></p>
+  <p id="daily-reference" class="scripture-reference"></p>
+  <p id="daily-reflection" class="scripture-reflection"></p>
+
+</section>
+
+<!-- THREE MAIN COLLECTIONS -->
+
+<section class="faith-collections">
+
+  <span class="faith-eyebrow"
+  data-en="DISCOVER • REFLECT • GROW"
+  data-fr="DÉCOUVRIR • MÉDITER • GRANDIR">
+  DISCOVER • REFLECT • GROW
+  </span>
+
+  <h2 class="faith-title"
+  data-en="Our Faith Collections"
+  data-fr="Nos collections spirituelles">
+  Our Faith Collections
+  </h2>
+
+  <div class="faith-grid">
+
+    <article class="faith-card">
+
+      <img src="images/biblical-wisdom.jpg"
+      alt="Open Bible surrounded by flowers and olive branches">
+
+      <div class="faith-card-content">
+
+        <h3 data-en="Biblical Wisdom & Reflections"
+        data-fr="Sagesse biblique et méditations">
+        Biblical Wisdom & Reflections
+        </h3>
+
+        <p data-en="Discover the beauty of Scripture through Bible verses, meaningful reflections, biblical teachings and timeless lessons for everyday life."
+        data-fr="Découvrez la beauté des Écritures à travers des versets bibliques, des méditations, des enseignements et des leçons intemporelles pour la vie quotidienne.">
+        Discover the beauty of Scripture through Bible verses,
+        meaningful reflections, biblical teachings and timeless
+        lessons for everyday life.
+        </p>
+
+        <span class="coming-soon"
+        data-en="Articles coming soon"
+        data-fr="Articles à venir">
+        Articles coming soon
+        </span>
+
+        <small class="faith-small"
+        data-en="AI-generated illustration"
+        data-fr="Illustration générée par IA">
+        AI-generated illustration
+        </small>
+
+      </div>
+    </article>
+
+    <article class="faith-card">
+
+      <img src="images/prayer-growth.jpg"
+      alt="Wooden cross, white flowers and peaceful candlelight">
+
+      <div class="faith-card-content">
+
+        <h3 data-en="Prayer & Spiritual Growth"
+        data-fr="Prière et croissance spirituelle">
+        Prayer & Spiritual Growth
+        </h3>
+
+        <p data-en="Nurture your relationship with God through prayer, devotionals, gratitude, spiritual discipline and moments of quiet reflection."
+        data-fr="Nourrissez votre relation avec Dieu à travers la prière, les méditations, la gratitude, la discipline spirituelle et les moments de recueillement.">
+        Nurture your relationship with God through prayer,
+        devotionals, gratitude, spiritual discipline and
+        moments of quiet reflection.
+        </p>
+
+        <span class="coming-soon"
+        data-en="Articles coming soon"
+        data-fr="Articles à venir">
+        Articles coming soon
+        </span>
+
+        <small class="faith-small"
+        data-en="AI-generated illustration"
+        data-fr="Illustration générée par IA">
+        AI-generated illustration
+        </small>
+
+      </div>
+    </article>
+
+    <article class="faith-card">
+
+      <img src="images/faith-everyday.jpg"
+      alt="Peaceful garden bench surrounded by flowers">
+
+      <div class="faith-card-content">
+
+        <h3 data-en="Faith in Everyday Life"
+        data-fr="La foi au quotidien">
+        Faith in Everyday Life
+        </h3>
+
+        <p data-en="Explore personal reflections, testimonies, forgiveness, humility, hope and the ways faith can guide us through life's joys and challenges."
+        data-fr="Découvrez des réflexions personnelles, des témoignages, le pardon, l’humilité, l’espérance et la manière dont la foi nous accompagne dans les joies et les épreuves de la vie.">
+        Explore personal reflections, testimonies, forgiveness,
+        humility, hope and the ways faith can guide us
+        through life's joys and challenges.
+        </p>
+
+        <span class="coming-soon"
+        data-en="Articles coming soon"
+        data-fr="Articles à venir">
+        Articles coming soon
+        </span>
+
+        <small class="faith-small"
+        data-en="AI-generated illustration"
+        data-fr="Illustration générée par IA">
+        AI-generated illustration
+        </small>
+
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<!-- THE PASTOR'S CORNER -->
+
+<section class="pastor-corner" id="pastor">
+
+  <span class="faith-eyebrow"
+  data-en="FAITH • WISDOM • GUIDANCE"
+  data-fr="FOI • SAGESSE • ACCOMPAGNEMENT">
+  FAITH • WISDOM • GUIDANCE
+  </span>
+
+  <h2 class="faith-title"
+  data-en="The Pastor’s Corner"
+  data-fr="Le coin du pasteur">
+  The Pastor’s Corner
+  </h2>
+
+  <p style="font-style:italic;color:var(--dark-sage)"
+  data-en="Guidance rooted in Scripture, shared with love and compassion."
+  data-fr="Des conseils ancrés dans les Écritures, partagés avec amour et compassion.">
+  Guidance rooted in Scripture, shared with love and compassion.
+  </p>
+
+  <p class="pastor-description"
+  data-en="I am delighted to dedicate this corner to spiritual guidance and meaningful conversations. My father, a pastor, will contribute biblical wisdom, encouragement and responses to selected questions. My mother may also join us in sharing encouragement, personal reflections and words of wisdom."
+  data-fr="Je suis heureuse de consacrer cet espace à l’accompagnement spirituel et aux échanges enrichissants. Mon père, pasteur, partagera des enseignements bibliques, des encouragements et des réponses à certaines questions. Ma mère pourra également nous rejoindre pour partager des encouragements, des réflexions personnelles et des paroles de sagesse.">
+  I am delighted to dedicate this corner to spiritual guidance
+  and meaningful conversations. My father, a pastor, will
+  contribute biblical wisdom, encouragement and responses
+  to selected questions. My mother may also join us in sharing
+  encouragement, personal reflections and words of wisdom.
+  </p>
+
+  <div class="pastor-links">
+
+    <div class="pastor-link">
+      <h3 data-en="A Pastor’s Advice"
+      data-fr="Les conseils du pasteur">
+      A Pastor’s Advice
+      </h3>
+
+      <p data-en="Biblical answers, spiritual guidance and thoughtful articles addressing life's questions."
+      data-fr="Des réponses bibliques, des conseils spirituels et des articles consacrés aux questions de la vie.">
+      Biblical answers, spiritual guidance and thoughtful
+      articles addressing life's questions.
+      </p>
+
+      <span class="coming-soon"
+      data-en="Coming soon"
+      data-fr="Prochainement">
+      Coming soon
+      </span>
+    </div>
+
+    <div class="pastor-link">
+      <h3 data-en="Watch & Listen"
+      data-fr="Regarder et écouter">
+      Watch & Listen
+      </h3>
+
+      <p data-en="Discover sermons, biblical teachings and messages of encouragement through our pastor's YouTube channel."
+      data-fr="Découvrez des prédications, des enseignements bibliques et des messages d’encouragement sur la chaîne YouTube de notre pasteur.">
+      Discover sermons, biblical teachings and messages
+      of encouragement through our pastor's YouTube channel.
+      </p>
+
+      <span class="coming-soon"
+      data-en="YouTube link coming soon"
+      data-fr="Lien YouTube à venir">
+      YouTube link coming soon
+      </span>
+    </div>
+
+    <div class="pastor-link">
+      <h3 data-en="Connect With Us"
+      data-fr="Restons en contact">
+      Connect With Us
+      </h3>
+
+      <p data-en="A space for pastoral contact, encouragement and future conversations with our family contributors."
+      data-fr="Un espace de contact pastoral, d’encouragement et de futurs échanges avec nos contributeurs familiaux.">
+      A space for pastoral contact, encouragement and
+      future conversations with our family contributors.
+      </p>
+
+      <span class="coming-soon"
+      data-en="Contact details coming soon"
+      data-fr="Coordonnées à venir">
+      Contact details coming soon
+      </span>
+    </div>
+
+  </div>
+
+  <h3 class="faith-title"
+  data-en="Ask the Pastor"
+  data-fr="Posez votre question au pasteur">
+  Ask the Pastor
+  </h3>
+
+  <p data-en="Do you have a question about faith, prayer, relationships, family or spiritual growth?"
+  data-fr="Avez-vous une question sur la foi, la prière, les relations, la famille ou la croissance spirituelle ?">
+  Do you have a question about faith, prayer,
+  relationships, family or spiritual growth?
+  </p>
+
+  <textarea class="faith-input" disabled
+  aria-label="Pastoral question"
+  data-placeholder-en="Question submissions will open soon..."
+  data-placeholder-fr="L’envoi de questions sera bientôt disponible..."
+  placeholder="Question submissions will open soon..."></textarea>
+
+  <br>
+
+  <button class="faith-button" disabled
+  data-en="Submit a Question — Coming Soon"
+  data-fr="Envoyer une question — Prochainement">
+  Submit a Question — Coming Soon
+  </button>
+
+  <p class="private-note"
+  data-en="Future submissions will be reviewed privately. Questions will only be published with your permission. Pastoral guidance does not replace professional medical, legal or mental health care."
+  data-fr="Les futures questions seront examinées en privé. Elles ne seront publiées qu’avec votre autorisation. L’accompagnement pastoral ne remplace pas les soins médicaux, juridiques ou psychologiques professionnels.">
+  Future submissions will be reviewed privately.
+  Questions will only be published with your permission.
+  Pastoral guidance does not replace professional medical,
+  legal or mental health care.
+  </p>
+
+</section>
+
+<!-- INTERACTIVE FAITH CORNERS -->
+
+<section class="faith-interactive">
+
+  <span class="faith-eyebrow"
+  data-en="A SPACE FOR YOUR HEART"
+  data-fr="UN ESPACE POUR VOTRE CŒUR">
+  A SPACE FOR YOUR HEART
+  </span>
+
+  <h2 class="faith-title"
+  data-en="Let Us Grow Together"
+  data-fr="Grandissons ensemble">
+  Let Us Grow Together
+  </h2>
+
+  <div class="interactive-grid">
+
+    <!-- PRAYER CORNER -->
+
+    <article class="interactive-card">
+
+      <h3 data-en="Prayer Corner"
+      data-fr="Le coin de la prière">
+      Prayer Corner
+      </h3>
+
+      <p data-en="Take a quiet moment to speak to God. Write down what is on your heart."
+      data-fr="Prenez un moment de calme pour parler à Dieu. Écrivez ce que vous avez sur le cœur.">
+      Take a quiet moment to speak to God.
+      Write down what is on your heart.
+      </p>
+
+      <textarea id="prayer-note" class="faith-input"
+      aria-label="Private prayer"
+      data-placeholder-en="Dear Lord..."
+      data-placeholder-fr="Seigneur..."
+      placeholder="Dear Lord..."></textarea>
+
+      <button class="faith-button"
+      onclick="clearNote('prayer-note','prayer-message')"
+      data-en="Amen — Clear My Prayer"
+      data-fr="Amen — Effacer ma prière">
+      Amen — Clear My Prayer
+      </button>
+
+      <p id="prayer-message" aria-live="polite"></p>
+
+      <p class="private-note"
+      data-en="Your prayer is not sent or saved by this website."
+      data-fr="Votre prière n’est ni envoyée ni enregistrée par ce site.">
+      Your prayer is not sent or saved by this website.
+      </p>
+
+    </article>
+
+    <!-- GRATITUDE CORNER -->
+
+    <article class="interactive-card">
+
+      <h3 data-en="Gratitude Corner"
+      data-fr="Le coin de la gratitude">
+      Gratitude Corner
+      </h3>
+
+      <p data-en="Even in difficult seasons, there can be something to be thankful for. What are you grateful for today?"
+      data-fr="Même dans les moments difficiles, il peut y avoir une raison d’être reconnaissant. Pour quoi êtes-vous reconnaissant aujourd’hui ?">
+      Even in difficult seasons, there can be something
+      to be thankful for. What are you grateful for today?
+      </p>
+
+      <textarea id="gratitude-note" class="faith-input"
+      aria-label="Private gratitude note"
+      data-placeholder-en="Today, I am grateful for..."
+      data-placeholder-fr="Aujourd’hui, je suis reconnaissant pour..."
+      placeholder="Today, I am grateful for..."></textarea>
+
+      <button class="faith-button"
+      onclick="clearNote('gratitude-note','gratitude-message')"
+      data-en="Give Thanks — Clear My Note"
+      data-fr="Rendre grâce — Effacer ma note">
+      Give Thanks — Clear My Note
+      </button>
+
+      <p id="gratitude-message" aria-live="polite"></p>
+
+      <p class="private-note"
+      data-en="Your gratitude note is not sent or saved by this website."
+      data-fr="Votre note de gratitude n’est ni envoyée ni enregistrée par ce site.">
+      Your gratitude note is not sent or saved by this website.
+      </p>
+
+    </article>
+
+    <!-- TESTIMONIES -->
+
+    <article class="interactive-card">
+
+      <h3 data-en="Share Your Testimony"
+      data-fr="Partagez votre témoignage">
+      Share Your Testimony
+      </h3>
+
+      <p data-en="Your story may encourage someone else. Share how faith has helped you find strength, hope or peace."
+      data-fr="Votre histoire peut encourager une autre personne. Partagez comment la foi vous a aidé à trouver la force, l’espérance ou la paix.">
+      Your story may encourage someone else.
+      Share how faith has helped you find strength,
+      hope or peace.
+      </p>
+
+      <textarea class="faith-input" disabled
+      aria-label="Testimony"
+      data-placeholder-en="Testimony submissions will open soon..."
+      data-placeholder-fr="L’envoi de témoignages sera bientôt disponible..."
+      placeholder="Testimony submissions will open soon..."></textarea>
+
+      <button class="faith-button" disabled
+      data-en="Share My Story — Coming Soon"
+      data-fr="Partager mon histoire — Prochainement">
+      Share My Story — Coming Soon
+      </button>
+
+      <p class="private-note"
+      data-en="Testimonies will be reviewed before publication and shared only with permission."
+      data-fr="Les témoignages seront examinés avant publication et partagés uniquement avec autorisation.">
+      Testimonies will be reviewed before publication
+      and shared only with permission.
+      </p>
+
+    </article>
+
+    <!-- WEEKLY REFLECTION -->
+
+    <article class="interactive-card">
+
+      <h3 data-en="A Moment of Reflection"
+      data-fr="Un moment de méditation">
+      A Moment of Reflection
+      </h3>
+
+      <span class="faith-eyebrow"
+      data-en="THIS WEEK’S QUESTION"
+      data-fr="LA QUESTION DE LA SEMAINE">
+      THIS WEEK’S QUESTION
+      </span>
+
+      <p id="weekly-question"
+      style="font-family:'Cormorant Garamond',serif;font-size:25px;color:var(--dark-sage)">
+      </p>
+
+      <textarea id="reflection-note" class="faith-input"
+      aria-label="Private reflection"
+      data-placeholder-en="Take your time and reflect..."
+      data-placeholder-fr="Prenez le temps de méditer..."
+      placeholder="Take your time and reflect..."></textarea>
+
+      <button class="faith-button"
+      onclick="clearNote('reflection-note','reflection-message')"
+      data-en="Finish My Reflection"
+      data-fr="Terminer ma méditation">
+      Finish My Reflection
+      </button>
+
+      <p id="reflection-message" aria-live="polite"></p>
+
+      <p class="private-note"
+      data-en="Your reflection is not sent or saved by this website."
+      data-fr="Votre méditation n’est ni envoyée ni enregistrée par ce site.">
+      Your reflection is not sent or saved by this website.
+      </p>
+
+    </article>
+
+  </div>
+
+</section>
+
+<!-- INSPIRATIONAL QUOTE -->
+
+<section class="faith-quote">
+
+  <p data-en="Walk by faith. Bloom with grace. Live with purpose."
+  data-fr="Marchez par la foi. Fleurissez avec grâce. Vivez avec un but.">
+  Walk by faith. Bloom with grace. Live with purpose.
+  </p>
+
+</section>
+
+<!-- COMMUNITY -->
+
+<section class="faith-community">
+
+  <h2 class="faith-title"
+  data-en="Faith Is a Journey We Can Share"
+  data-fr="La foi est un chemin que nous pouvons partager">
+  Faith Is a Journey We Can Share
+  </h2>
+
+  <p data-en="Whether you are seeking encouragement, discovering Scripture or simply looking for a peaceful moment, you are welcome in our community. Let us encourage one another with kindness, respect and love."
+  data-fr="Que vous recherchiez des encouragements, découvriez les Écritures ou souhaitiez simplement un moment de paix, vous êtes les bienvenus dans notre communauté. Encourageons-nous mutuellement avec bienveillance, respect et amour.">
+  Whether you are seeking encouragement, discovering
+  Scripture or simply looking for a peaceful moment,
+  you are welcome in our community. Let us encourage
+  one another with kindness, respect and love.
+  </p>
+
+  <a class="faith-button" href="index.html#community"
+  data-en="Join Our Community"
+  data-fr="Rejoignez notre communauté">
+  Join Our Community
+  </a>
+
+</section>
+
+</main>
+
+<footer>
+
+  <h2>Charlotte’s Wonders</h2>
+
+  <p data-en="Discover. Share. Inspire. Grow."
+  data-fr="Découvrir. Partager. Inspirer. Grandir.">
+  Discover. Share. Inspire. Grow.
+  </p>
+
+  <div class="footer-links">
+    <a href="index.html" data-en="Home" data-fr="Accueil">Home</a>
+    <a href="about.html" data-en="About Me" data-fr="À propos de moi">About Me</a>
+    <a href="index.html#community" data-en="Community" data-fr="Communauté">Community</a>
+  </div>
+
+  <small>© 2026 Charlotte’s Wonders</small>
+
+</footer>
+
+<script>
+
+let currentLanguage = 'en';
+
+const scriptures = [
+
+  {
+    en: "The LORD is my shepherd; I shall not want.",
+    fr: "L’Éternel est mon berger: je ne manquerai de rien.",
+    refEn: "Psalm 23:1 — KJV",
+    refFr: "Psaume 23:1 — Louis Segond 1910",
+    reflectionEn: "Remember that God's care is greater than your worries. You can trust Him even when the path ahead is uncertain.",
+    reflectionFr: "Souvenez-vous que la bienveillance de Dieu est plus grande que vos inquiétudes. Vous pouvez Lui faire confiance même lorsque le chemin est incertain."
+  },
+
+  {
+    en: "I can do all things through Christ which strengtheneth me.",
+    fr: "Je puis tout par celui qui me fortifie.",
+    refEn: "Philippians 4:13 — KJV",
+    refFr: "Philippiens 4:13 — Louis Segond 1910",
+    reflectionEn: "Whatever season you are facing, seek strength in Christ rather than relying only on yourself.",
+    reflectionFr: "Quelle que soit la saison que vous traversez, recherchez votre force en Christ plutôt que de compter uniquement sur vous-même."
+  },
+
+  {
+    en: "Be still, and know that I am God:",
+    fr: "Arrêtez, et sachez que je suis Dieu:",
+    refEn: "Psalm 46:10 — KJV (excerpt)",
+    refFr: "Psaume 46:11 — Louis Segond 1910 (extrait)",
+    reflectionEn: "Make room for silence today. You do not need to have every answer before trusting God.",
+    reflectionFr: "Accordez une place au silence aujourd’hui. Vous n’avez pas besoin d’avoir toutes les réponses pour faire confiance à Dieu."
+  },
+
+  {
+    en: "For we walk by faith, not by sight:",
+    fr: "car nous marchons par la foi et non par la vue,",
+    refEn: "2 Corinthians 5:7 — KJV",
+    refFr: "2 Corinthiens 5:7 — Louis Segond 1910",
+    reflectionEn: "Faith invites us to keep moving forward even when we cannot see the entire journey.",
+    reflectionFr: "La foi nous invite à avancer même lorsque nous ne pouvons pas voir l’ensemble du chemin."
+  },
+
+  {
+    en: "Pray without ceasing.",
+    fr: "Priez sans cesse.",
+    refEn: "1 Thessalonians 5:17 — KJV",
+    refFr: "1 Thessaloniciens 5:17 — Louis Segond 1910",
+    reflectionEn: "Prayer can become part of every ordinary moment. Speak to God with sincerity throughout your day.",
+    reflectionFr: "La prière peut faire partie de chaque moment du quotidien. Parlez à Dieu avec sincérité tout au long de votre journée."
+  },
+
+  {
+    en: "In every thing give thanks: for this is the will of God in Christ Jesus concerning you.",
+    fr: "Rendez grâces en toutes choses, car c’est à votre égard la volonté de Dieu en Jésus-Christ.",
+    refEn: "1 Thessalonians 5:18 — KJV",
+    refFr: "1 Thessaloniciens 5:18 — Louis Segond 1910",
+    reflectionEn: "Gratitude does not deny our difficulties. It helps us recognize blessings even in imperfect circumstances.",
+    reflectionFr: "La gratitude ne nie pas nos difficultés. Elle nous aide à reconnaître les bénédictions même dans des circonstances imparfaites."
+  },
+
+  {
+    en: "Let all your things be done with charity.",
+    fr: "Que tout ce que vous faites se fasse avec charité!",
+    refEn: "1 Corinthians 16:14 — KJV",
+    refFr: "1 Corinthiens 16:14 — Louis Segond 1910",
+    reflectionEn: "Allow love to guide your words, decisions and actions today.",
+    reflectionFr: "Laissez l’amour guider vos paroles, vos décisions et vos actions aujourd’hui."
+  }
+
+];
+
+const weeklyQuestions = [
+
+  {
+    en: "What is one worry you would like to surrender to God this week?",
+    fr: "Quelle inquiétude aimeriez-vous remettre entre les mains de Dieu cette semaine ?"
+  },
+
+  {
+    en: "How can you show more kindness and patience to someone this week?",
+    fr: "Comment pouvez-vous témoigner davantage de bienveillance et de patience à quelqu’un cette semaine ?"
+  },
+
+  {
+    en: "What blessing have you overlooked recently?",
+    fr: "Quelle bénédiction avez-vous récemment négligée ?"
+  },
+
+  {
+    en: "What has a difficult season taught you about faith?",
+    fr: "Qu’est-ce qu’une période difficile vous a appris sur la foi ?"
+  },
+
+  {
+    en: "How can you make more room for prayer in your daily life?",
+    fr: "Comment pouvez-vous accorder davantage de place à la prière dans votre vie quotidienne ?"
+  },
+
+  {
+    en: "What does forgiveness mean to you in this season of your life?",
+    fr: "Que signifie le pardon pour vous à cette étape de votre vie ?"
+  }
+
+];
+
+function updateFaithContent() {
+
+  const today = new Date();
+
+  const dayNumber = Math.floor(
+    Date.UTC(today.getFullYear(),today.getMonth(),today.getDate())
+    / 86400000
+  );
+
+  const verse = scriptures[dayNumber % scriptures.length];
+
+  document.getElementById('daily-verse').textContent =
+    '“' + verse[currentLanguage] + '”';
+
+  document.getElementById('daily-reference').textContent =
+    currentLanguage === 'fr' ? verse.refFr : verse.refEn;
+
+  document.getElementById('daily-reflection').textContent =
+    currentLanguage === 'fr' ? verse.reflectionFr : verse.reflectionEn;
+
+  const weekNumber = Math.floor((dayNumber + 3) / 7);
+
+  const question = weeklyQuestions[weekNumber % weeklyQuestions.length];
+
+  document.getElementById('weekly-question').textContent =
+    question[currentLanguage];
+
+}
+
+function changeLanguage(lang) {
+
+  currentLanguage = lang === 'fr' ? 'fr' : 'en';
+
+  document.documentElement.lang = currentLanguage;
+
+  document.querySelectorAll('[data-en][data-fr]').forEach(function(element) {
+    element.textContent = element.getAttribute('data-' + currentLanguage);
+  });
+
+  document.querySelectorAll('[data-placeholder-en]').forEach(function(element) {
+    element.placeholder =
+      element.getAttribute('data-placeholder-' + currentLanguage);
+  });
+
+  document.querySelectorAll(
+    '#prayer-message,#gratitude-message,#reflection-message'
+  ).forEach(function(element) {
+    element.textContent = '';
+  });
+
+  try {
+    localStorage.setItem('language',currentLanguage);
+  } catch(error) {}
+
+  updateFaithContent();
+
+}
+
+function clearNote(fieldId,messageId) {
+
+  const field = document.getElementById(fieldId);
+  const message = document.getElementById(messageId);
+
+  if (!field.value.trim()) {
+    message.textContent = currentLanguage === 'fr'
+      ? 'Prenez votre temps.'
+      : 'Take your time.';
+    return;
+  }
+
+  field.value = '';
+
+  const messages = {
+
+    'prayer-note': {
+      en: 'Amen. May your heart find peace.',
+      fr: 'Amen. Que votre cœur trouve la paix.'
+    },
+
+    'gratitude-note': {
+      en: 'May gratitude continue to fill your heart.',
+      fr: 'Que la gratitude continue de remplir votre cœur.'
+    },
+
+    'reflection-note': {
+      en: 'May this moment bring you peace and encouragement.',
+      fr: 'Que ce moment vous apporte paix et encouragement.'
+    }
+
+  };
+
+  message.textContent = messages[fieldId][currentLanguage];
+
+}
+
+let savedLanguage = 'en';
+
+try {
+  savedLanguage = localStorage.getItem('language') || 'en';
+} catch(error) {}
+
+changeLanguage(savedLanguage);
+
+</script>
+
+</body>
+</html>
