@@ -1,0 +1,771 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Life & Inspiration | Charlotte’s Wonders</title>
+<link rel="stylesheet" href="style.css">
+
+<style>
+
+.life-banner {
+  min-height: 350px;
+  margin: 25px 4%;
+  border-radius: 10px;
+  background: linear-gradient(rgba(45,25,30,.25),rgba(45,25,30,.45)),
+  url('images/Lifestyle.png') center/cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+  padding: 30px;
+}
+
+.life-banner h2 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(40px,6vw,70px);
+  color: white;
+  margin: 0 0 15px;
+}
+
+.life-banner p {
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.life-intro {
+  max-width: 850px;
+  margin: auto;
+  padding: 40px 25px;
+  text-align: center;
+  line-height: 1.9;
+}
+
+.life-eyebrow {
+  font-size: 11px;
+  letter-spacing: 3px;
+  color: var(--red);
+  text-transform: uppercase;
+}
+
+.life-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(30px,4vw,44px);
+  color: var(--deep-red);
+  margin: 12px 0;
+}
+
+.life-collections {
+  padding: 30px 5% 45px;
+  text-align: center;
+}
+
+.life-grid {
+  display: grid;
+  grid-template-columns: repeat(3,minmax(0,1fr));
+  gap: 25px;
+  margin-top: 30px;
+}
+
+.life-card {
+  background: white;
+  border: 1px solid #eadfd5;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0,0,0,.04);
+}
+
+.life-card img {
+  width: 100%;
+  height: 270px;
+  object-fit: cover;
+  display: block;
+}
+
+.life-card-content {
+  padding: 25px 20px;
+}
+
+.life-card h3 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 30px;
+  line-height: 1.2;
+  color: var(--deep-red);
+}
+
+.life-card p {
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+.image-credit {
+  display: block;
+  font-size: 10px;
+  color: #756b65;
+  margin-top: 10px;
+}
+
+.coming-soon {
+  display: block;
+  margin-top: 20px;
+  color: var(--red);
+  font-size: 11px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+/* CONVERSATION CORNER */
+
+.conversation-corner {
+  box-sizing: border-box;
+  max-width: 780px;
+  width: 92%;
+  margin: 25px auto;
+  padding: 30px 25px;
+  background: #fbeef0;
+  border: 1px solid #ead4d9;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.conversation-corner h2 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 34px;
+  color: var(--deep-red);
+  margin: 10px 0;
+}
+
+.conversation-subtitle {
+  font-size: 13px;
+  font-style: italic;
+  color: #75605d;
+  margin-bottom: 20px;
+}
+
+.weekly-question {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 27px;
+  color: var(--deep-red);
+  line-height: 1.4;
+  margin: 15px auto;
+}
+
+.conversation-input {
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 90px;
+  padding: 15px;
+  margin: 12px auto;
+  border: 1px solid #e1cbd0;
+  border-radius: 6px;
+  background: white;
+  font-family: inherit;
+  font-size: 14px;
+  color: #493d39;
+  resize: vertical;
+}
+
+.life-button {
+  display: inline-block;
+  background: var(--red);
+  color: white;
+  border: none;
+  border-radius: 4px;
+  padding: 13px 24px;
+  font-family: inherit;
+  font-size: 12px;
+  letter-spacing: .5px;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.life-button:hover {
+  background: var(--deep-red);
+}
+
+.life-button:disabled {
+  background: #b99b9f;
+  cursor: not-allowed;
+}
+
+.conversation-note {
+  font-size: 11px;
+  color: #75605d;
+  line-height: 1.7;
+}
+
+.life-quote {
+  background: #fff8ef;
+  border: 1px solid #eee1d1;
+  margin: 30px 4%;
+  padding: 45px 25px;
+  text-align: center;
+  border-radius: 8px;
+}
+
+.life-quote p {
+  font-family: 'Allura', cursive;
+  font-size: clamp(32px,5vw,48px);
+  color: var(--red);
+  margin: 0;
+}
+
+.life-community {
+  max-width: 850px;
+  margin: auto;
+  padding: 45px 25px;
+  text-align: center;
+  line-height: 1.9;
+}
+
+@media(max-width:850px) {
+
+  .life-grid {
+    grid-template-columns: 1fr;
+    max-width: 550px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .life-banner {
+    min-height: 280px;
+  }
+
+  .life-card img {
+    height: 260px;
+  }
+
+  .conversation-corner {
+    padding: 25px 18px;
+  }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="topbar">
+
+  <span data-en="A JOURNAL OF MEANINGFUL LIVING"
+  data-fr="UN JOURNAL POUR UNE VIE INSPIRÉE">
+  A JOURNAL OF MEANINGFUL LIVING
+  </span>
+
+  <div class="language">
+    <button onclick="changeLanguage('en')">EN</button> |
+    <button onclick="changeLanguage('fr')">FR</button>
+  </div>
+
+</div>
+
+<header class="brand">
+
+  <img src="images/Hibiscus.png"
+  class="brand-flower" alt="Hibiscus">
+
+  <h1>Charlotte’s Wonders</h1>
+
+  <p class="categories"
+  data-en="CULTURE • FOOD • FAITH • LIFESTYLE • PURPOSE"
+  data-fr="CULTURE • CUISINE • FOI • ART DE VIVRE • VOCATION">
+  CULTURE • FOOD • FAITH • LIFESTYLE • PURPOSE
+  </p>
+
+  <p class="tagline"
+  data-en="Rooted in my heritage, open to the world."
+  data-fr="Ancrée dans mon héritage, ouverte sur le monde.">
+  Rooted in my heritage, open to the world.
+  </p>
+
+</header>
+
+<nav>
+
+  <a href="index.html"
+  data-en="Home" data-fr="Accueil">Home</a>
+
+  <a href="culture.html"
+  data-en="Culture" data-fr="Culture">Culture</a>
+
+  <a href="food.html"
+  data-en="Food" data-fr="Cuisine">Food</a>
+
+  <a href="faith.html"
+  data-en="Faith" data-fr="Foi">Faith</a>
+
+  <a href="lifestyle.html"
+  aria-current="page" style="color:var(--red)"
+  data-en="Lifestyle" data-fr="Art de vivre">Lifestyle</a>
+
+  <a href="music.html"
+  data-en="Music" data-fr="Musique">Music</a>
+
+  <a href="innovation.html"
+  data-en="Innovation" data-fr="Innovation">Innovation</a>
+
+  <a href="humanity.html"
+  data-en="Humanity" data-fr="Humanité">Humanity</a>
+
+  <a href="about.html"
+  data-en="About" data-fr="À propos">About</a>
+
+  <a href="index.html#community"
+  data-en="Community" data-fr="Communauté">Community</a>
+
+</nav>
+
+<main>
+
+<!-- PAGE BANNER -->
+
+<section class="life-banner">
+
+  <div>
+
+    <h2 data-en="Life & Inspiration"
+    data-fr="Vie et Inspiration">
+    Life & Inspiration
+    </h2>
+
+    <p data-en="Meaningful conversations. Beautiful memories. Endless possibilities."
+    data-fr="Des conversations enrichissantes. De beaux souvenirs. Des possibilités infinies.">
+    Meaningful conversations. Beautiful memories.
+    Endless possibilities.
+    </p>
+
+  </div>
+
+</section>
+
+<small class="image-credit" style="text-align:center"
+data-en="AI-generated illustration"
+data-fr="Illustration générée par intelligence artificielle">
+AI-generated illustration
+</small>
+
+<!-- INTRODUCTION -->
+
+<section class="life-intro">
+
+  <span class="life-eyebrow"
+  data-en="THE BEAUTY OF THE JOURNEY"
+  data-fr="LA BEAUTÉ DU CHEMIN">
+  THE BEAUTY OF THE JOURNEY
+  </span>
+
+  <h2 class="life-title"
+  data-en="Life is a collection of stories"
+  data-fr="La vie est une collection d’histoires">
+  Life is a collection of stories
+  </h2>
+
+  <p data-en="Every experience has something to teach us. Every conversation offers a new perspective, and every beautiful moment becomes part of our story. This space is dedicated to personal growth, meaningful exchanges, discoveries and the memories that make life extraordinary. Let us learn from one another, celebrate our differences and grow together."
+  data-fr="Chaque expérience a quelque chose à nous apprendre. Chaque conversation nous offre une nouvelle perspective, et chaque beau moment devient une partie de notre histoire. Cet espace est consacré au développement personnel, aux échanges enrichissants, aux découvertes et aux souvenirs qui rendent la vie extraordinaire. Apprenons les uns des autres, célébrons nos différences et grandissons ensemble.">
+
+  Every experience has something to teach us.
+  Every conversation offers a new perspective,
+  and every beautiful moment becomes part of our story.
+  This space is dedicated to personal growth,
+  meaningful exchanges, discoveries and the memories
+  that make life extraordinary.
+  Let us learn from one another,
+  celebrate our differences and grow together.
+
+  </p>
+
+</section>
+
+<!-- THREE MAIN COLLECTIONS -->
+
+<section class="life-collections">
+
+  <span class="life-eyebrow"
+  data-en="REFLECT • CONNECT • DISCOVER"
+  data-fr="RÉFLÉCHIR • ÉCHANGER • DÉCOUVRIR">
+  REFLECT • CONNECT • DISCOVER
+  </span>
+
+  <h2 class="life-title"
+  data-en="Our Life & Inspiration Collections"
+  data-fr="Nos collections Vie et Inspiration">
+  Our Life & Inspiration Collections
+  </h2>
+
+  <div class="life-grid">
+
+    <!-- PERSONAL GROWTH -->
+
+    <article class="life-card">
+
+      <img src="images/personal-growth.png"
+      alt="Open journal, gold pen, flowers and a cup of coffee">
+
+      <div class="life-card-content">
+
+        <h3 data-en="Personal Growth & Reflections"
+        data-fr="Développement personnel et réflexions">
+        Personal Growth & Reflections
+        </h3>
+
+        <p data-en="Explore personal experiences, life lessons, humility, maturity, self-discovery and overcoming challenges. A space to reflect on our dreams, ambitions, decisions and new beginnings."
+        data-fr="Explorez les expériences personnelles, les leçons de vie, l’humilité, la maturité, la découverte de soi et les défis à surmonter. Un espace pour réfléchir à nos rêves, nos ambitions, nos décisions et nos nouveaux départs.">
+
+        Explore personal experiences, life lessons,
+        humility, maturity, self-discovery and
+        overcoming challenges. A space to reflect
+        on our dreams, ambitions, decisions
+        and new beginnings.
+
+        </p>
+
+        <span class="coming-soon"
+        data-en="Articles coming soon"
+        data-fr="Articles à venir">
+        Articles coming soon
+        </span>
+
+        <small class="image-credit"
+        data-en="AI-generated illustration"
+        data-fr="Illustration générée par IA">
+        AI-generated illustration
+        </small>
+
+      </div>
+
+    </article>
+
+    <!-- MEANINGFUL CONVERSATIONS -->
+
+    <article class="life-card">
+
+      <img src="images/meaningful-conversations.png"
+      alt="An inviting white table with a Let's Talk sign">
+
+      <div class="life-card-content">
+
+        <h3 data-en="Meaningful Conversations"
+        data-fr="Conversations enrichissantes">
+        Meaningful Conversations
+        </h3>
+
+        <p data-en="Let’s talk about life, relationships, marriage, family, society, cultural differences, education, careers, ambitions and personal values. Discover inspiring stories, interviews, guest contributions and different perspectives through respectful and open dialogue."
+        data-fr="Parlons de la vie, des relations, du mariage, de la famille, de la société, des différences culturelles, de l’éducation, des carrières, des ambitions et des valeurs personnelles. Découvrez des histoires inspirantes, des entretiens, des contributions d’invités et différentes perspectives à travers un dialogue ouvert et respectueux.">
+
+        Let’s talk about life, relationships, marriage,
+        family, society, cultural differences, education,
+        careers, ambitions and personal values.
+        Discover inspiring stories, interviews,
+        guest contributions and different perspectives
+        through respectful and open dialogue.
+
+        </p>
+
+        <span class="coming-soon"
+        data-en="Conversations coming soon"
+        data-fr="Conversations à venir">
+        Conversations coming soon
+        </span>
+
+        <small class="image-credit"
+        data-en="AI-generated illustration"
+        data-fr="Illustration générée par IA">
+        AI-generated illustration
+        </small>
+
+      </div>
+
+    </article>
+
+    <!-- BEAUTIFUL MOMENTS -->
+
+    <article class="life-card">
+
+      <img src="images/beautiful-moments.png"
+      alt="Travel memories arranged with a camera, map and journal">
+
+      <div class="life-card-content">
+
+        <h3 data-en="Life’s Beautiful Moments"
+        data-fr="Les beaux moments de la vie">
+        Life’s Beautiful Moments
+        </h3>
+
+        <p data-en="Discover the beauty of travel, family celebrations, weddings, childhood memories and everyday joys. Through photography and personal storytelling, I invite you to experience meaningful moments, new places and unforgettable discoveries with me."
+        data-fr="Découvrez la beauté des voyages, des célébrations familiales, des mariages, des souvenirs d’enfance et des joies du quotidien. À travers la photographie et mes récits personnels, je vous invite à partager avec moi des moments précieux, de nouveaux horizons et des découvertes inoubliables.">
+
+        Discover the beauty of travel, family celebrations,
+        weddings, childhood memories and everyday joys.
+        Through photography and personal storytelling,
+        I invite you to experience meaningful moments,
+        new places and unforgettable discoveries with me.
+
+        </p>
+
+        <span class="coming-soon"
+        data-en="Stories coming soon"
+        data-fr="Récits à venir">
+        Stories coming soon
+        </span>
+
+        <small class="image-credit"
+        data-en="Personal travel photographs — Pherlaine Nguimi. AI-assisted collage."
+        data-fr="Photographies personnelles de voyage — Pherlaine Nguimi. Montage assisté par IA.">
+        Personal travel photographs — Pherlaine Nguimi.
+        AI-assisted collage.
+        </small>
+
+      </div>
+
+    </article>
+
+  </div>
+
+</section>
+
+<!-- COMPACT CONVERSATION CORNER -->
+
+<section class="conversation-corner" id="conversation">
+
+  <span class="life-eyebrow"
+  data-en="LET’S TALK"
+  data-fr="PARLONS-EN">
+  LET’S TALK
+  </span>
+
+  <h2 data-en="The Conversation Corner"
+  data-fr="Le coin des conversations">
+  The Conversation Corner
+  </h2>
+
+  <p class="conversation-subtitle"
+  data-en="Different perspectives. Meaningful exchanges."
+  data-fr="Différentes perspectives. Des échanges enrichissants.">
+  Different perspectives. Meaningful exchanges.
+  </p>
+
+  <span class="life-eyebrow"
+  data-en="QUESTION OF THE WEEK"
+  data-fr="LA QUESTION DE LA SEMAINE">
+  QUESTION OF THE WEEK
+  </span>
+
+  <p id="weekly-question" class="weekly-question"></p>
+
+  <textarea class="conversation-input" disabled
+  aria-label="Your thoughts"
+  data-placeholder-en="Share your thoughts..."
+  data-placeholder-fr="Partagez vos réflexions..."
+  placeholder="Share your thoughts..."></textarea>
+
+  <button class="life-button" disabled
+  data-en="Join the Conversation"
+  data-fr="Rejoignez la conversation">
+  Join the Conversation
+  </button>
+
+  <p class="conversation-note"
+  data-en="Reader submissions will open soon. All perspectives are welcome when shared with kindness and respect. Contributions will be reviewed before publication."
+  data-fr="Les contributions des lecteurs seront bientôt ouvertes. Toutes les perspectives sont les bienvenues lorsqu’elles sont exprimées avec bienveillance et respect. Les contributions seront examinées avant publication.">
+
+  Reader submissions will open soon.
+  All perspectives are welcome when shared
+  with kindness and respect.
+  Contributions will be reviewed before publication.
+
+  </p>
+
+</section>
+
+<!-- INSPIRATIONAL QUOTE -->
+
+<section class="life-quote">
+
+  <p data-en="Collect memories. Embrace growth. Find beauty in the journey."
+  data-fr="Collectionnez les souvenirs. Grandissez. Trouvez la beauté du chemin.">
+
+  Collect memories. Embrace growth.
+  Find beauty in the journey.
+
+  </p>
+
+</section>
+
+<!-- COMMUNITY -->
+
+<section class="life-community">
+
+  <h2 class="life-title"
+  data-en="Every Voice Has a Story"
+  data-fr="Chaque voix a une histoire">
+  Every Voice Has a Story
+  </h2>
+
+  <p data-en="Do you have a story to share, a conversation to suggest or an inspiring experience? Charlotte’s Wonders welcomes ideas, guest contributions and meaningful collaborations. Together, we can create a space where curiosity, respect and inspiration bring people closer."
+  data-fr="Vous avez une histoire à partager, un sujet de conversation à proposer ou une expérience inspirante ? Charlotte’s Wonders accueille vos idées, les contributions d’invités et les collaborations enrichissantes. Ensemble, créons un espace où la curiosité, le respect et l’inspiration rapprochent les personnes.">
+
+  Do you have a story to share, a conversation
+  to suggest or an inspiring experience?
+  Charlotte’s Wonders welcomes ideas,
+  guest contributions and meaningful collaborations.
+  Together, we can create a space where curiosity,
+  respect and inspiration bring people closer.
+
+  </p>
+
+  <a href="index.html#community" class="life-button"
+  data-en="Join Our Community"
+  data-fr="Rejoignez notre communauté">
+  Join Our Community
+  </a>
+
+</section>
+
+</main>
+
+<footer>
+
+  <h2>Charlotte’s Wonders</h2>
+
+  <p data-en="Discover. Share. Inspire. Grow."
+  data-fr="Découvrir. Partager. Inspirer. Grandir.">
+  Discover. Share. Inspire. Grow.
+  </p>
+
+  <div class="footer-links">
+
+    <a href="index.html"
+    data-en="Home" data-fr="Accueil">Home</a>
+
+    <a href="about.html"
+    data-en="About Me" data-fr="À propos de moi">About Me</a>
+
+    <a href="index.html#community"
+    data-en="Community" data-fr="Communauté">Community</a>
+
+  </div>
+
+  <small>© 2026 Charlotte’s Wonders</small>
+
+</footer>
+
+<script>
+
+let currentLanguage = 'en';
+
+const weeklyQuestions = [
+
+  {
+    en: "What is one life lesson you wish you had learned earlier?",
+    fr: "Quelle leçon de vie auriez-vous aimé apprendre plus tôt ?"
+  },
+
+  {
+    en: "What does success truly mean to you?",
+    fr: "Que signifie véritablement la réussite pour vous ?"
+  },
+
+  {
+    en: "How has your cultural heritage shaped the person you are today?",
+    fr: "Comment votre héritage culturel a-t-il façonné la personne que vous êtes aujourd’hui ?"
+  },
+
+  {
+    en: "What makes a relationship meaningful and lasting?",
+    fr: "Qu’est-ce qui rend une relation profonde et durable ?"
+  },
+
+  {
+    en: "What dream would you pursue if fear were not holding you back?",
+    fr: "Quel rêve poursuivriez-vous si la peur ne vous retenait pas ?"
+  },
+
+  {
+    en: "What can younger and older generations learn from each other?",
+    fr: "Que peuvent apprendre les jeunes et les anciennes générations les unes des autres ?"
+  },
+
+  {
+    en: "Which travel experience or personal discovery changed your perspective on life?",
+    fr: "Quel voyage ou quelle découverte personnelle a changé votre vision de la vie ?"
+  },
+
+  {
+    en: "What does living a meaningful life look like to you?",
+    fr: "Que représente pour vous une vie pleine de sens ?"
+  }
+
+];
+
+function updateWeeklyQuestion() {
+
+  const today = new Date();
+
+  const dayNumber = Math.floor(
+    Date.UTC(
+      today.getFullYear(),
+      today.getMonth(),
+      today.getDate()
+    ) / 86400000
+  );
+
+  const weekNumber = Math.floor((dayNumber + 3) / 7);
+
+  const index = weekNumber % weeklyQuestions.length;
+
+  document.getElementById('weekly-question').textContent =
+    weeklyQuestions[index][currentLanguage];
+
+}
+
+function changeLanguage(lang) {
+
+  currentLanguage = lang === 'fr' ? 'fr' : 'en';
+
+  document.documentElement.lang = currentLanguage;
+
+  document.querySelectorAll('[data-en][data-fr]')
+  .forEach(function(element) {
+
+    element.textContent =
+      element.getAttribute('data-' + currentLanguage);
+
+  });
+
+  document.querySelectorAll('[data-placeholder-en]')
+  .forEach(function(element) {
+
+    element.placeholder =
+      element.getAttribute(
+        'data-placeholder-' + currentLanguage
+      );
+
+  });
+
+  try {
+
+    localStorage.setItem('language',currentLanguage);
+
+  } catch(error) {}
+
+  updateWeeklyQuestion();
+
+}
+
+let savedLanguage = 'en';
+
+try {
+
+  savedLanguage = localStorage.getItem('language') || 'en';
+
+} catch(error) {}
+
+changeLanguage(savedLanguage);
+
+</script>
+
+</body>
+</html>
