@@ -152,46 +152,92 @@
   letter-spacing: 1px;
   text-transform: uppercase;
 }
+<!-- THE PASTOR'S CORNER -->
 
-.pastor-corner {
-  background: var(--cream);
-  border: 1px solid #dedfd4;
-  border-radius: 12px;
-  margin: 25px 4%;
-  padding: 45px 25px;
-  text-align: center;
-}
+<section class="pastor-corner" id="pastor"
+style="max-width:950px;margin:25px auto;padding:25px 20px;">
 
-.pastor-description {
-  max-width: 750px;
-  margin: 20px auto;
-  line-height: 1.9;
-}
+  <h2 class="faith-title"
+  data-en="The Pastor’s Corner"
+  data-fr="Le coin du pasteur">
+  The Pastor’s Corner
+  </h2>
 
-.pastor-links {
-  display: grid;
-  grid-template-columns: repeat(3,1fr);
-  gap: 15px;
-  max-width: 950px;
-  margin: 30px auto;
-}
+  <p style="font-style:italic;color:var(--dark-sage)"
+  data-en="Faith, wisdom and encouragement."
+  data-fr="Foi, sagesse et encouragement.">
+  Faith, wisdom and encouragement.
+  </p>
 
-.pastor-link {
-  background: white;
-  border: 1px solid #e1e5da;
-  padding: 25px 15px;
-  border-radius: 8px;
-}
+  <div class="interactive-grid" style="margin-top:20px;gap:15px;">
 
-.pastor-link h3 {
-  font-family: 'Cormorant Garamond', serif;
-  color: var(--dark-sage);
-  font-size: 24px;
-}
+    <article class="interactive-card" style="padding:20px;">
 
-.pastor-link p {
-  font-size: 13px;
-  line-height: 1.8;
+      <h3 data-en="Ask the Pastor"
+      data-fr="Posez votre question au pasteur">
+      Ask the Pastor
+      </h3>
+
+      <p data-en="Have a spiritual question? Share what is on your heart."
+      data-fr="Une question spirituelle ? Partagez ce que vous avez sur le cœur.">
+      Have a spiritual question?
+      Share what is on your heart.
+      </p>
+
+      <textarea class="faith-input"
+      style="min-height:85px;"
+      aria-label="Question for the pastor"
+      data-placeholder-en="Write your question here..."
+      data-placeholder-fr="Écrivez votre question ici..."
+      placeholder="Write your question here..."></textarea>
+
+      <button class="faith-button" disabled
+      data-en="Send Question"
+      data-fr="Envoyer ma question">
+      Send Question
+      </button>
+
+      <p class="private-note"
+      data-en="Question submissions will open soon. Please do not enter sensitive personal information."
+      data-fr="L’envoi de questions sera bientôt disponible. Veuillez ne pas saisir d’informations personnelles sensibles.">
+      Question submissions will open soon.
+      Please do not enter sensitive personal information.
+      </p>
+
+    </article>
+
+    <article class="interactive-card" style="padding:20px;">
+
+      <h3 data-en="Connect With Us"
+      data-fr="Restons en contact">
+      Connect With Us
+      </h3>
+
+      <p data-en="Connect directly with our pastor for spiritual guidance, prayer and encouragement."
+      data-fr="Échangez directement avec notre pasteur pour des conseils spirituels, la prière et des encouragements.">
+      Connect directly with our pastor for spiritual guidance,
+      prayer and encouragement.
+      </p>
+
+      <button class="faith-button" disabled
+      data-en="Contact the Pastor"
+      data-fr="Contacter le pasteur">
+      Contact the Pastor
+      </button>
+
+      <p class="private-note"
+      data-en="Contact information coming soon."
+      data-fr="Coordonnées bientôt disponibles.">
+      Contact information coming soon.
+      </p>
+
+    </article>
+
+  </div>
+
+</section>
+
+
 }
 
 .faith-interactive {
