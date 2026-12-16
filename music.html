@@ -1,0 +1,596 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Music & Discoveries | Charlotte’s Wonders</title>
+<link rel="stylesheet" href="style.css">
+
+<style>
+:root {
+    --music-gold: #b39463;
+    --music-cream: #faf5ed;
+    --music-brown: #705441;
+}
+
+.music-banner {
+    min-height: 350px;
+    margin: 25px 4%;
+    border-radius: 10px;
+    background: linear-gradient(
+        rgba(30,25,20,.25),
+        rgba(30,25,20,.48)
+    ), url('images/Music.png') center/cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    padding: 30px;
+}
+
+.music-banner h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(40px,6vw,70px);
+    color: white;
+    margin: 10px 0;
+}
+
+.music-banner p {
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.music-intro {
+    max-width: 850px;
+    margin: auto;
+    padding: 40px 25px;
+    text-align: center;
+    line-height: 1.9;
+}
+
+.music-eyebrow {
+    font-size: 11px;
+    letter-spacing: 3px;
+    color: var(--music-brown);
+    text-transform: uppercase;
+}
+
+.music-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(32px,4vw,46px);
+    color: var(--deep-red);
+    margin: 15px 0;
+}
+
+.music-collections {
+    padding: 25px 5% 45px;
+    text-align: center;
+}
+
+.music-grid {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.music-card {
+    background: white;
+    border: 1px solid #e9dfd4;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,.04);
+}
+
+.music-card img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    display: block;
+}
+
+.music-card-content {
+    padding: 25px 20px;
+}
+
+.music-card h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 30px;
+    line-height: 1.2;
+    color: var(--deep-red);
+    margin: 0 0 15px;
+}
+
+.music-card p {
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+.music-credit {
+    display: block;
+    font-size: 10px;
+    color: #756b65;
+    margin: 12px 0;
+    text-align: center;
+}
+
+.music-coming {
+    display: block;
+    margin-top: 20px;
+    font-size: 11px;
+    letter-spacing: 1px;
+    color: var(--red);
+    text-transform: uppercase;
+}
+
+.weekly-music {
+    max-width: 950px;
+    margin: 30px auto;
+    padding: 35px 25px;
+    background: var(--music-cream);
+    border: 1px solid #e4d6c2;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.weekly-icon {
+    font-size: 38px;
+    color: var(--music-brown);
+}
+
+.weekly-music p {
+    max-width: 650px;
+    margin: 15px auto;
+    line-height: 1.9;
+    font-size: 14px;
+}
+
+.discovery-card {
+    background: white;
+    border: 1px solid #e6dbce;
+    border-radius: 8px;
+    padding: 25px;
+    max-width: 600px;
+    margin: 25px auto 0;
+}
+
+.discovery-card h3 {
+    font-family: 'Cormorant Garamond', serif;
+    color: var(--music-brown);
+    font-size: 28px;
+    margin: 10px 0;
+}
+
+.music-quote {
+    background: var(--blush);
+    margin: 30px 4%;
+    padding: 45px 25px;
+    text-align: center;
+    border-radius: 8px;
+}
+
+.music-quote p {
+    font-family: 'Allura', cursive;
+    font-size: clamp(32px,5vw,48px);
+    color: var(--red);
+    margin: 0;
+}
+
+.music-community {
+    max-width: 850px;
+    margin: auto;
+    padding: 45px 25px;
+    text-align: center;
+    line-height: 1.9;
+}
+
+.music-button {
+    display: inline-block;
+    padding: 14px 25px;
+    background: var(--red);
+    color: white;
+    text-decoration: none;
+    border-radius: 4px;
+    font-size: 12px;
+    letter-spacing: 1px;
+    margin-top: 15px;
+}
+
+.music-button:hover {
+    background: var(--deep-red);
+}
+
+@media(max-width:850px) {
+    .music-grid {
+        grid-template-columns: 1fr;
+        max-width: 550px;
+        margin: 30px auto;
+    }
+
+    .music-banner {
+        min-height: 280px;
+    }
+
+    .weekly-music {
+        margin: 25px 4%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="topbar">
+    <span
+        data-en="A JOURNAL OF MEANINGFUL LIVING"
+        data-fr="UN JOURNAL POUR UNE VIE INSPIRÉE">
+        A JOURNAL OF MEANINGFUL LIVING
+    </span>
+
+    <div class="language">
+        <button onclick="changeLanguage('en')">EN</button>
+        |
+        <button onclick="changeLanguage('fr')">FR</button>
+    </div>
+</div>
+
+<header class="brand">
+    <img src="images/Hibiscus.png"
+         class="brand-flower"
+         alt="Hibiscus">
+
+    <h1>Charlotte’s Wonders</h1>
+
+    <p class="categories"
+       data-en="CULTURE • FOOD • FAITH • LIFESTYLE • PURPOSE"
+       data-fr="CULTURE • CUISINE • FOI • ART DE VIVRE • VOCATION">
+       CULTURE • FOOD • FAITH • LIFESTYLE • PURPOSE
+    </p>
+
+    <p class="tagline"
+       data-en="Rooted in my heritage, open to the world."
+       data-fr="Ancrée dans mon héritage, ouverte sur le monde.">
+       Rooted in my heritage, open to the world.
+    </p>
+</header>
+
+<nav>
+    <a href="index.html"
+       data-en="Home" data-fr="Accueil">Home</a>
+
+    <a href="culture.html"
+       data-en="Culture" data-fr="Culture">Culture</a>
+
+    <a href="food.html"
+       data-en="Food" data-fr="Cuisine">Food</a>
+
+    <a href="faith.html"
+       data-en="Faith" data-fr="Foi">Faith</a>
+
+    <a href="lifestyle.html"
+       data-en="Lifestyle" data-fr="Art de vivre">Lifestyle</a>
+
+    <a href="music.html"
+       aria-current="page"
+       style="color:var(--red)"
+       data-en="Music" data-fr="Musique">Music</a>
+
+    <a href="innovation.html"
+       data-en="Innovation" data-fr="Innovation">Innovation</a>
+
+    <a href="humanity.html"
+       data-en="Humanity" data-fr="Humanité">Humanity</a>
+
+    <a href="about.html"
+       data-en="About" data-fr="À propos">About</a>
+
+    <a href="index.html#community"
+       data-en="Community" data-fr="Communauté">Community</a>
+</nav>
+
+<main>
+
+<section class="music-banner">
+    <div>
+        <h2 data-en="Music & Discoveries"
+            data-fr="Musique et Découvertes">
+            Music & Discoveries
+        </h2>
+
+        <p data-en="Different rhythms. Shared emotions. Endless discoveries."
+           data-fr="Des rythmes différents. Des émotions partagées. Des découvertes infinies.">
+           Different rhythms. Shared emotions. Endless discoveries.
+        </p>
+    </div>
+</section>
+
+<span class="music-credit"
+      data-en="AI-generated illustration"
+      data-fr="Illustration générée par IA">
+      AI-generated illustration
+</span>
+
+<section class="music-intro">
+
+    <span class="music-eyebrow"
+          data-en="BEYOND WORDS"
+          data-fr="AU-DELÀ DES MOTS">
+          BEYOND WORDS
+    </span>
+
+    <h2 class="music-title"
+        data-en="Music connects us all"
+        data-fr="La musique nous rassemble">
+        Music connects us all
+    </h2>
+
+    <p data-en="Music carries memories, tells stories, preserves traditions and brings people together. From the ancestral rhythms of Africa to melodies from around the world, this space celebrates the beauty, diversity and power of music. Let us discover new sounds, revisit timeless classics and share the songs that inspire us."
+       data-fr="La musique porte nos souvenirs, raconte des histoires, préserve les traditions et rassemble les peuples. Des rythmes ancestraux de l’Afrique aux mélodies du monde entier, cet espace célèbre la beauté, la diversité et la puissance de la musique. Découvrons de nouvelles sonorités, retrouvons les classiques intemporels et partageons les chansons qui nous inspirent.">
+       Music carries memories, tells stories, preserves traditions and brings people together. From the ancestral rhythms of Africa to melodies from around the world, this space celebrates the beauty, diversity and power of music. Let us discover new sounds, revisit timeless classics and share the songs that inspire us.
+    </p>
+
+</section>
+
+<section class="music-collections">
+
+    <span class="music-eyebrow"
+          data-en="EXPLORE AND LISTEN"
+          data-fr="EXPLORER ET ÉCOUTER">
+          EXPLORE AND LISTEN
+    </span>
+
+    <h2 class="music-title"
+        data-en="Music Collections"
+        data-fr="Collections musicales">
+        Music Collections
+    </h2>
+
+    <div class="music-grid">
+
+        <article class="music-card">
+
+            <img src="images/traditional-music.png"
+                 alt="African-inspired traditional musical instruments"
+                 loading="lazy">
+
+            <div class="music-card-content">
+
+                <h3 data-en="Traditional Music & Cultural Heritage"
+                    data-fr="Musique traditionnelle et patrimoine culturel">
+                    Traditional Music & Cultural Heritage
+                </h3>
+
+                <p data-en="Discover the musical heritage of Gabon and Africa, ancestral rhythms, traditional dances, instruments such as the Fang Mvet, and the stories and traditions passed down through generations."
+                   data-fr="Découvrez le patrimoine musical du Gabon et de l’Afrique, les rythmes ancestraux, les danses traditionnelles, les instruments tels que le Mvet fang, ainsi que les histoires et traditions transmises de génération en génération.">
+                   Discover the musical heritage of Gabon and Africa, ancestral rhythms, traditional dances, instruments such as the Fang Mvet, and the stories and traditions passed down through generations.
+                </p>
+
+                <span class="music-coming"
+                      data-en="Articles coming soon"
+                      data-fr="Articles à venir">
+                      Articles coming soon
+                </span>
+
+                <span class="music-credit"
+                      data-en="AI-generated illustration; not an authentic Mvet photograph"
+                      data-fr="Illustration générée par IA ; il ne s’agit pas d’une photographie authentique du Mvet">
+                      AI-generated illustration; not an authentic Mvet photograph
+                </span>
+
+            </div>
+        </article>
+
+        <article class="music-card">
+
+            <img src="images/world-music.png"
+                 alt="Musical diversity and instruments from around the world"
+                 loading="lazy">
+
+            <div class="music-card-content">
+
+                <h3 data-en="Music Around the World"
+                    data-fr="Musiques du monde">
+                    Music Around the World
+                </h3>
+
+                <p data-en="Explore different musical genres, international artists, contemporary sounds and musical traditions. From jazz and classical music to soul, Afrobeat and beyond, discover the rhythms that connect cultures."
+                   data-fr="Explorez différents genres musicaux, des artistes internationaux, des sonorités contemporaines et des traditions musicales. Du jazz à la musique classique, en passant par la soul et l’afrobeat, découvrez les rythmes qui rapprochent les cultures.">
+                   Explore different musical genres, international artists, contemporary sounds and musical traditions. From jazz and classical music to soul, Afrobeat and beyond, discover the rhythms that connect cultures.
+                </p>
+
+                <span class="music-coming"
+                      data-en="Discoveries coming soon"
+                      data-fr="Découvertes à venir">
+                      Discoveries coming soon
+                </span>
+
+                <span class="music-credit"
+                      data-en="AI-generated illustration"
+                      data-fr="Illustration générée par IA">
+                      AI-generated illustration
+                </span>
+
+            </div>
+        </article>
+
+        <article class="music-card">
+
+            <img src="images/music-inspiration.png"
+                 alt="Vintage wooden record player with vinyl and traditional decorative elements"
+                 loading="lazy">
+
+            <div class="music-card-content">
+
+                <h3 data-en="Music, Stories & Inspiration"
+                    data-fr="Musique, histoires et inspiration">
+                    Music, Stories & Inspiration
+                </h3>
+
+                <p data-en="Discover meaningful songs, inspiring artists, gospel music, timeless classics and personal favorites. Explore the emotions, memories and life lessons that music brings into our everyday lives."
+                   data-fr="Découvrez des chansons porteuses de sens, des artistes inspirants, le gospel, des classiques intemporels et des coups de cœur. Explorez les émotions, les souvenirs et les leçons de vie que la musique apporte à notre quotidien.">
+                   Discover meaningful songs, inspiring artists, gospel music, timeless classics and personal favorites. Explore the emotions, memories and life lessons that music brings into our everyday lives.
+                </p>
+
+                <span class="music-coming"
+                      data-en="Stories coming soon"
+                      data-fr="Histoires à venir">
+                      Stories coming soon
+                </span>
+
+                <span class="music-credit"
+                      data-en="AI-generated illustration"
+                      data-fr="Illustration générée par IA">
+                      AI-generated illustration
+                </span>
+
+            </div>
+        </article>
+
+    </div>
+
+</section>
+
+<!-- MUSICAL DISCOVERY OF THE WEEK -->
+
+<section class="weekly-music">
+
+    <div class="weekly-icon" aria-hidden="true">♫</div>
+
+    <span class="music-eyebrow"
+          data-en="SOMETHING NEW TO LISTEN TO"
+          data-fr="UNE NOUVELLE DÉCOUVERTE À ÉCOUTER">
+          SOMETHING NEW TO LISTEN TO
+    </span>
+
+    <h2 class="music-title"
+        data-en="Musical Discovery of the Week"
+        data-fr="Découverte musicale de la semaine">
+        Musical Discovery of the Week
+    </h2>
+
+    <p data-en="A space to discover a song, an artist, a timeless classic or a new musical treasure. Different cultures, different generations, different genres — one shared love for music."
+       data-fr="Un espace pour découvrir une chanson, un artiste, un classique intemporel ou un nouveau trésor musical. Des cultures, des générations et des genres différents, réunis par un même amour de la musique.">
+       A space to discover a song, an artist, a timeless classic or a new musical treasure. Different cultures, different generations, different genres — one shared love for music.
+    </p>
+
+    <div class="discovery-card">
+
+        <h3 data-en="Our First Musical Discovery"
+            data-fr="Notre première découverte musicale">
+            Our First Musical Discovery
+        </h3>
+
+        <p data-en="Our first selection is coming soon. Stay tuned for music worth discovering and sharing."
+           data-fr="Notre première sélection arrive bientôt. Restez à l’écoute pour découvrir et partager de belles mélodies.">
+           Our first selection is coming soon. Stay tuned for music worth discovering and sharing.
+        </p>
+
+        <span class="music-coming"
+              data-en="Coming soon"
+              data-fr="Bientôt disponible">
+              Coming soon
+        </span>
+
+    </div>
+
+</section>
+
+<section class="music-quote">
+
+    <p data-en="Different melodies, one shared humanity."
+       data-fr="Des mélodies différentes, une humanité commune.">
+       Different melodies, one shared humanity.
+    </p>
+
+</section>
+
+<section class="music-community">
+
+    <span class="music-eyebrow"
+          data-en="LET US SHARE OUR DISCOVERIES"
+          data-fr="PARTAGEONS NOS DÉCOUVERTES">
+          LET US SHARE OUR DISCOVERIES
+    </span>
+
+    <h2 class="music-title"
+        data-en="What Are You Listening To?"
+        data-fr="Qu’écoutez-vous en ce moment ?">
+        What Are You Listening To?
+    </h2>
+
+    <p data-en="Everyone has a song that brings back a memory, an artist who inspires them or a melody that makes their day brighter. I look forward to discovering your musical favorites, recommendations and stories as our community grows."
+       data-fr="Chacun a une chanson qui lui rappelle un souvenir, un artiste qui l’inspire ou une mélodie qui illumine sa journée. J’ai hâte de découvrir vos coups de cœur musicaux, vos recommandations et vos histoires au fil du développement de notre communauté.">
+       Everyone has a song that brings back a memory, an artist who inspires them or a melody that makes their day brighter. I look forward to discovering your musical favorites, recommendations and stories as our community grows.
+    </p>
+
+    <a class="music-button"
+       href="index.html#community"
+       data-en="Join Our Community"
+       data-fr="Rejoignez notre communauté">
+       Join Our Community
+    </a>
+
+</section>
+
+</main>
+
+<footer>
+
+    <h2>Charlotte’s Wonders</h2>
+
+    <p data-en="Discover. Share. Inspire. Grow."
+       data-fr="Découvrir. Partager. Inspirer. Grandir.">
+       Discover. Share. Inspire. Grow.
+    </p>
+
+    <div class="footer-links">
+
+        <a href="index.html"
+           data-en="Home"
+           data-fr="Accueil">Home</a>
+
+        <a href="about.html"
+           data-en="About Me"
+           data-fr="À propos de moi">About Me</a>
+
+        <a href="index.html#community"
+           data-en="Community"
+           data-fr="Communauté">Community</a>
+
+    </div>
+
+    <small>© 2026 Charlotte’s Wonders</small>
+
+</footer>
+
+<script>
+function changeLanguage(lang) {
+
+    document.documentElement.lang = lang;
+
+    document.querySelectorAll('[data-en][data-fr]')
+        .forEach(function(element) {
+            element.textContent =
+                element.getAttribute('data-' + lang);
+        });
+
+    try {
+        localStorage.setItem('language', lang);
+    } catch(error) {}
+}
+
+let savedLanguage = 'en';
+
+try {
+    if(localStorage.getItem('language') === 'fr') {
+        savedLanguage = 'fr';
+    }
+} catch(error) {}
+
+changeLanguage(savedLanguage);
+</script>
+
+</body>
+</html>
