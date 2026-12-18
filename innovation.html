@@ -1,0 +1,707 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ideas & Innovation | Charlotte’s Wonders</title>
+<link rel="stylesheet" href="style.css">
+
+<style>
+:root {
+  --idea-raspberry: #982D49;
+  --idea-pink: #E9B9AE;
+  --idea-blue: #273A60;
+  --idea-gold: #DCC394;
+  --idea-white: #FFFFFF;
+}
+
+.idea-banner {
+  margin: 25px 4%;
+  padding: 65px 25px;
+  text-align: center;
+  background: linear-gradient(120deg, #fff8f5, #f5e3e1, #edf0f7);
+  border: 1px solid var(--idea-gold);
+  border-radius: 10px;
+}
+
+.idea-eyebrow {
+  font-size: 11px;
+  letter-spacing: 3px;
+  font-weight: 600;
+  color: var(--idea-raspberry);
+}
+
+.idea-banner h2 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(42px, 6vw, 75px);
+  color: var(--idea-blue);
+  margin: 15px 0;
+}
+
+.idea-banner p {
+  color: var(--idea-blue);
+  line-height: 1.8;
+}
+
+.idea-intro {
+  max-width: 850px;
+  margin: auto;
+  padding: 35px 25px;
+  text-align: center;
+  line-height: 1.9;
+}
+
+.idea-heading {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(30px, 4vw, 45px);
+  color: var(--idea-raspberry);
+  margin: 15px 0;
+}
+
+.idea-collections {
+  padding: 25px 5% 50px;
+  text-align: center;
+}
+
+.idea-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 25px;
+  margin-top: 30px;
+}
+
+.idea-card {
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid #e8dcd5;
+  box-shadow: 0 5px 18px rgba(39,58,96,.07);
+}
+
+.idea-card:nth-child(1) {
+  background: #f8e8e5;
+}
+
+.idea-card:nth-child(2) {
+  background: #edf0f7;
+}
+
+.idea-card:nth-child(3) {
+  background: #faf3e5;
+}
+
+.idea-card img {
+  width: 100%;
+  height: 245px;
+  object-fit: cover;
+  display: block;
+}
+
+.idea-card-content {
+  padding: 25px 20px 30px;
+}
+
+.idea-card h3 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 30px;
+  color: var(--idea-blue);
+  line-height: 1.2;
+  margin: 12px 0;
+}
+
+.idea-card p {
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+.idea-topics {
+  margin-top: 20px;
+  padding-top: 15px;
+  border-top: 1px solid var(--idea-gold);
+  font-size: 12px;
+  line-height: 2;
+  color: var(--idea-blue);
+}
+
+.idea-soon {
+  display: block;
+  margin-top: 20px;
+  font-size: 10px;
+  letter-spacing: 2px;
+  color: var(--idea-raspberry);
+  font-weight: 600;
+}
+
+.idea-credit {
+  display: block;
+  padding: 7px;
+  font-size: 10px;
+  color: #756b65;
+}
+
+.curiosity-message {
+  margin: 15px 4% 40px;
+  padding: 45px 8%;
+  background: #fffaf6;
+  border-top: 2px solid var(--idea-gold);
+  border-bottom: 2px solid var(--idea-gold);
+  text-align: center;
+}
+
+.curiosity-message h2 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 38px;
+  color: var(--idea-raspberry);
+}
+
+.curiosity-message p {
+  max-width: 900px;
+  margin: 20px auto;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(21px, 3vw, 27px);
+  font-style: italic;
+  line-height: 1.65;
+  color: var(--idea-blue);
+}
+
+.podcast-section {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  margin: 40px 4%;
+  border-radius: 10px;
+  overflow: hidden;
+  background: var(--idea-blue);
+}
+
+.podcast-image {
+  display: flex;
+  flex-direction: column;
+  background: #fff8f2;
+}
+
+.podcast-image img {
+  width: 100%;
+  flex: 1;
+  min-height: 300px;
+  object-fit: cover;
+}
+
+.podcast-content {
+  padding: 40px 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  color: white;
+}
+
+.podcast-content h2 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 42px;
+  color: white;
+  margin: 15px 0;
+}
+
+.podcast-content p {
+  font-size: 14px;
+  line-height: 1.9;
+  color: white;
+}
+
+.podcast-label {
+  color: var(--idea-gold);
+  font-size: 11px;
+  letter-spacing: 3px;
+}
+
+.podcast-soon {
+  align-self: flex-start;
+  display: inline-block;
+  background: var(--idea-gold);
+  color: var(--idea-blue);
+  padding: 12px 22px;
+  border-radius: 4px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  margin-top: 20px;
+}
+
+.idea-community {
+  max-width: 850px;
+  margin: auto;
+  text-align: center;
+  padding: 40px 25px 60px;
+  line-height: 1.9;
+}
+
+.idea-button {
+  display: inline-block;
+  padding: 14px 26px;
+  background: var(--idea-raspberry);
+  color: white;
+  border-radius: 5px;
+  text-decoration: none;
+  font-size: 12px;
+  letter-spacing: 1px;
+  margin-top: 15px;
+}
+
+.idea-button:hover {
+  background: var(--idea-blue);
+  color: white;
+}
+
+@media (max-width: 850px) {
+  .idea-grid {
+    grid-template-columns: 1fr;
+    max-width: 550px;
+    margin: 30px auto 0;
+  }
+
+  .podcast-section {
+    grid-template-columns: 1fr;
+  }
+
+  .podcast-image img {
+    min-height: 0;
+    height: auto;
+    object-fit: contain;
+  }
+
+  .podcast-content {
+    padding: 30px 25px;
+  }
+
+  .idea-banner {
+    padding: 45px 20px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="topbar">
+  <span data-en="A JOURNAL OF MEANINGFUL LIVING"
+        data-fr="UN JOURNAL POUR UNE VIE INSPIRÉE">
+    A JOURNAL OF MEANINGFUL LIVING
+  </span>
+
+  <div class="language">
+    <button onclick="changeLanguage('en')">EN</button>
+    |
+    <button onclick="changeLanguage('fr')">FR</button>
+  </div>
+</div>
+
+<header class="brand">
+  <img src="images/Hibiscus.png"
+       class="brand-flower" alt="Hibiscus">
+
+  <h1>Charlotte’s Wonders</h1>
+
+  <p class="categories"
+     data-en="CULTURE • FOOD • FAITH • LIFESTYLE • PURPOSE"
+     data-fr="CULTURE • CUISINE • FOI • ART DE VIVRE • VOCATION">
+    CULTURE • FOOD • FAITH • LIFESTYLE • PURPOSE
+  </p>
+
+  <p class="tagline"
+     data-en="Rooted in my heritage, open to the world."
+     data-fr="Ancrée dans mon héritage, ouverte sur le monde.">
+    Rooted in my heritage, open to the world.
+  </p>
+</header>
+
+<nav>
+  <a href="index.html" data-en="HOME" data-fr="ACCUEIL">HOME</a>
+  <a href="culture.html" data-en="CULTURE" data-fr="CULTURE">CULTURE</a>
+  <a href="food.html" data-en="FOOD" data-fr="CUISINE">FOOD</a>
+  <a href="faith.html" data-en="FAITH" data-fr="FOI">FAITH</a>
+  <a href="lifestyle.html" data-en="LIFESTYLE" data-fr="ART DE VIVRE">LIFESTYLE</a>
+  <a href="music.html" data-en="MUSIC" data-fr="MUSIQUE">MUSIC</a>
+  <a href="innovation.html" aria-current="page"
+     style="color:var(--red)"
+     data-en="INNOVATION" data-fr="INNOVATION">INNOVATION</a>
+  <a href="humanity.html" data-en="HUMANITY" data-fr="HUMANITÉ">HUMANITY</a>
+  <a href="about.html" data-en="ABOUT" data-fr="À PROPOS">ABOUT</a>
+  <a href="index.html#community" data-en="COMMUNITY" data-fr="COMMUNAUTÉ">COMMUNITY</a>
+</nav>
+
+<main>
+
+<section class="idea-banner">
+
+  <span class="idea-eyebrow"
+        data-en="A SPACE FOR CURIOUS MINDS"
+        data-fr="UN ESPACE POUR LES ESPRITS CURIEUX">
+    A SPACE FOR CURIOUS MINDS
+  </span>
+
+  <h2 data-en="Ideas & Innovation"
+      data-fr="Idées et innovation">
+    Ideas & Innovation
+  </h2>
+
+  <p data-en="Question. Imagine. Discover. Create."
+     data-fr="Questionner. Imaginer. Découvrir. Créer.">
+    Question. Imagine. Discover. Create.
+  </p>
+
+</section>
+
+<section class="idea-intro">
+
+  <span class="idea-eyebrow"
+        data-en="BEYOND THE FAMILIAR"
+        data-fr="AU-DELÀ DU FAMILIER">
+    BEYOND THE FAMILIAR
+  </span>
+
+  <h2 class="idea-heading"
+      data-en="Where Curiosity Meets Possibility"
+      data-fr="Quand la curiosité rencontre les possibles">
+    Where Curiosity Meets Possibility
+  </h2>
+
+  <p data-en="Welcome to a space where ideas have no borders, questions are welcomed, and imagination has room to grow. Together, we explore different perspectives, challenge familiar ways of thinking and imagine a more meaningful future."
+     data-fr="Bienvenue dans un espace où les idées n’ont pas de frontières, où les questions sont les bienvenues et où l’imagination peut grandir. Ensemble, explorons différentes perspectives, remettons en question nos habitudes de pensée et imaginons un avenir porteur de sens.">
+    Welcome to a space where ideas have no borders,
+    questions are welcomed, and imagination has room
+    to grow. Together, we explore different perspectives,
+    challenge familiar ways of thinking and imagine
+    a more meaningful future.
+  </p>
+
+</section>
+
+<section class="idea-collections">
+
+  <h2 class="idea-heading"
+      data-en="Explore Our Collections"
+      data-fr="Explorez nos collections">
+    Explore Our Collections
+  </h2>
+
+  <div class="idea-grid">
+
+    <article class="idea-card">
+
+      <img src="images/ideas-without-borders.png"
+           alt="Contemporary African art gallery and creative exchange"
+           loading="lazy">
+
+      <small class="idea-credit"
+             data-en="AI-generated illustration"
+             data-fr="Illustration générée par IA">
+        AI-generated illustration
+      </small>
+
+      <div class="idea-card-content">
+
+        <span class="idea-eyebrow"
+              data-en="EXPLORE"
+              data-fr="EXPLORER">EXPLORE</span>
+
+        <h3 data-en="Ideas Without Borders"
+            data-fr="Des idées sans frontières">
+          Ideas Without Borders
+        </h3>
+
+        <p data-en="Discover inspiring ideas, creative minds and diverse perspectives from Africa and around the world. A celebration of knowledge, cultural exchange and ideas worth sharing."
+           data-fr="Découvrez des idées inspirantes, des esprits créatifs et des perspectives diverses d’Afrique et du monde entier. Une célébration du savoir, des échanges culturels et des idées qui méritent d’être partagées.">
+          Discover inspiring ideas, creative minds and
+          diverse perspectives from Africa and around
+          the world. A celebration of knowledge,
+          cultural exchange and ideas worth sharing.
+        </p>
+
+        <div class="idea-topics">
+          <span data-en="Ideas Worth Sharing"
+                data-fr="Des idées à partager">
+            Ideas Worth Sharing
+          </span><br>
+          <span data-en="Inspiring Minds"
+                data-fr="Des esprits inspirants">
+            Inspiring Minds
+          </span><br>
+          <span data-en="Global Perspectives"
+                data-fr="Perspectives du monde">
+            Global Perspectives
+          </span>
+        </div>
+
+        <span class="idea-soon"
+              data-en="ARTICLES COMING SOON"
+              data-fr="ARTICLES À VENIR">
+          ARTICLES COMING SOON
+        </span>
+
+      </div>
+    </article>
+
+    <article class="idea-card">
+
+      <img src="images/reimagining-life.webp"
+           alt="An artistic umbrella releasing colorful butterflies"
+           loading="lazy">
+
+      <small class="idea-credit"
+             data-en="AI-generated illustration"
+             data-fr="Illustration générée par IA">
+        AI-generated illustration
+      </small>
+
+      <div class="idea-card-content">
+
+        <span class="idea-eyebrow"
+              data-en="REIMAGINE"
+              data-fr="RÉIMAGINER">REIMAGINE</span>
+
+        <h3 data-en="Reimagining Everyday Life"
+            data-fr="Réimaginer le quotidien">
+          Reimagining Everyday Life
+        </h3>
+
+        <p data-en="What if we looked at familiar things differently? Explore unconventional thinking, meaningful questions and creative approaches to everyday challenges, education, work and society."
+           data-fr="Et si nous regardions autrement les choses familières ? Explorons des façons de penser différentes, des questions enrichissantes et des approches créatives face aux défis du quotidien, de l’éducation, du travail et de la société.">
+          What if we looked at familiar things differently?
+          Explore unconventional thinking, meaningful
+          questions and creative approaches to everyday
+          challenges, education, work and society.
+        </p>
+
+        <div class="idea-topics">
+          <span data-en="What If?"
+                data-fr="Et si ?">What If?</span><br>
+          <span data-en="New Perspectives"
+                data-fr="Nouvelles perspectives">
+            New Perspectives
+          </span><br>
+          <span data-en="Everyday Creativity"
+                data-fr="Créativité au quotidien">
+            Everyday Creativity
+          </span>
+        </div>
+
+        <span class="idea-soon"
+              data-en="ARTICLES COMING SOON"
+              data-fr="ARTICLES À VENIR">
+          ARTICLES COMING SOON
+        </span>
+
+      </div>
+    </article>
+
+    <article class="idea-card">
+
+      <img src="images/future-we-imagine.png"
+           alt="A young green seedling growing toward the sunrise"
+           loading="lazy">
+
+      <small class="idea-credit"
+             data-en="AI-generated illustration"
+             data-fr="Illustration générée par IA">
+        AI-generated illustration
+      </small>
+
+      <div class="idea-card-content">
+
+        <span class="idea-eyebrow"
+              data-en="ENVISION"
+              data-fr="IMAGINER">ENVISION</span>
+
+        <h3 data-en="The Future We Imagine"
+            data-fr="L’avenir que nous imaginons">
+          The Future We Imagine
+        </h3>
+
+        <p data-en="Every meaningful change begins with a seed of possibility. Explore ideas that make a difference, opportunities for future generations, social progress and the world we hope to build together."
+           data-fr="Tout changement porteur de sens commence par une graine de possibilité. Explorons les idées qui font la différence, les opportunités pour les générations futures, le progrès social et le monde que nous souhaitons construire ensemble.">
+          Every meaningful change begins with a seed
+          of possibility. Explore ideas that make a
+          difference, opportunities for future generations,
+          social progress and the world we hope to build together.
+        </p>
+
+        <div class="idea-topics">
+          <span data-en="Ideas That Make a Difference"
+                data-fr="Des idées qui font la différence">
+            Ideas That Make a Difference
+          </span><br>
+          <span data-en="Seeds of Tomorrow"
+                data-fr="Les graines de demain">
+            Seeds of Tomorrow
+          </span><br>
+          <span data-en="Visions and Possibilities"
+                data-fr="Visions et possibilités">
+            Visions and Possibilities
+          </span>
+        </div>
+
+        <span class="idea-soon"
+              data-en="ARTICLES COMING SOON"
+              data-fr="ARTICLES À VENIR">
+          ARTICLES COMING SOON
+        </span>
+
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<section class="curiosity-message">
+
+  <span class="idea-eyebrow"
+        data-en="OUR GUIDING PHILOSOPHY"
+        data-fr="NOTRE PHILOSOPHIE">
+    OUR GUIDING PHILOSOPHY
+  </span>
+
+  <h2 data-en="The Beauty of Curiosity"
+      data-fr="La beauté de la curiosité">
+    The Beauty of Curiosity
+  </h2>
+
+  <p data-en="No question is too small, no imagination too vast, and no mind too wise to learn something new. Curiosity opens the doors of knowledge, humility keeps them open, and discernment teaches us which paths to follow."
+     data-fr="Aucune question n’est insignifiante, aucune imagination n’est trop vaste, et aucun esprit n’est trop sage pour apprendre quelque chose de nouveau. La curiosité ouvre les portes du savoir, l’humilité les maintient ouvertes, et le discernement nous apprend quels chemins emprunter.">
+    No question is too small, no imagination too vast,
+    and no mind too wise to learn something new.
+    Curiosity opens the doors of knowledge, humility
+    keeps them open, and discernment teaches us
+    which paths to follow.
+  </p>
+
+  <p data-en="Surround yourself with those who enrich your mind, uplift your spirit and generously share the light of their wisdom."
+     data-fr="Entourez-vous de ceux qui enrichissent votre esprit, élèvent votre âme et partagent généreusement la lumière de leur sagesse.">
+    Surround yourself with those who enrich your mind,
+    uplift your spirit and generously share the light
+    of their wisdom.
+  </p>
+
+</section>
+
+<section class="podcast-section">
+
+  <div class="podcast-image">
+
+    <img src="images/podcast-coming-soon.png"
+         alt="Elegant podcast conversation lounge with a Coming Soon sign"
+         loading="lazy">
+
+    <small class="idea-credit"
+           data-en="AI-generated concept for our future podcast"
+           data-fr="Concept généré par IA pour notre futur podcast">
+      AI-generated concept for our future podcast
+    </small>
+
+  </div>
+
+  <div class="podcast-content">
+
+    <span class="podcast-label"
+          data-en="A NEW CHAPTER"
+          data-fr="UN NOUVEAU CHAPITRE">
+      A NEW CHAPTER
+    </span>
+
+    <h2 data-en="The Podcast Corner"
+        data-fr="L’espace podcast">
+      The Podcast Corner
+    </h2>
+
+    <p data-en="A future space for meaningful conversations, curious minds, diverse voices and inspiring perspectives."
+       data-fr="Un futur espace dédié aux conversations enrichissantes, aux esprits curieux, aux voix diverses et aux perspectives inspirantes.">
+      A future space for meaningful conversations,
+      curious minds, diverse voices and inspiring
+      perspectives.
+    </p>
+
+    <p data-en="Together, we will explore questions worth asking, ideas worth sharing and stories worth listening to."
+       data-fr="Ensemble, nous explorerons des questions qui méritent d’être posées, des idées qui méritent d’être partagées et des histoires qui méritent d’être écoutées.">
+      Together, we will explore questions worth asking,
+      ideas worth sharing and stories worth listening to.
+    </p>
+
+    <span class="podcast-soon"
+          data-en="COMING SOON"
+          data-fr="BIENTÔT">
+      COMING SOON
+    </span>
+
+  </div>
+</section>
+
+<section class="idea-community">
+
+  <span class="idea-eyebrow"
+        data-en="YOUR VOICE MATTERS"
+        data-fr="VOTRE VOIX COMPTE">
+    YOUR VOICE MATTERS
+  </span>
+
+  <h2 class="idea-heading"
+      data-en="What’s on Your Mind?"
+      data-fr="Quelles sont vos idées ?">
+    What’s on Your Mind?
+  </h2>
+
+  <p data-en="An idea, a question, a different perspective or a topic you would love to explore? Charlotte’s Wonders welcomes curiosity, respectful conversations and the exchange of knowledge."
+     data-fr="Une idée, une question, une perspective différente ou un sujet que vous aimeriez explorer ? Charlotte’s Wonders accueille la curiosité, les conversations respectueuses et le partage du savoir.">
+    An idea, a question, a different perspective or a
+    topic you would love to explore? Charlotte’s Wonders
+    welcomes curiosity, respectful conversations and
+    the exchange of knowledge.
+  </p>
+
+  <a href="index.html#community"
+     class="idea-button"
+     data-en="JOIN OUR COMMUNITY"
+     data-fr="REJOIGNEZ NOTRE COMMUNAUTÉ">
+    JOIN OUR COMMUNITY
+  </a>
+
+</section>
+
+</main>
+
+<footer>
+
+  <h2>Charlotte’s Wonders</h2>
+
+  <p data-en="Discover. Share. Inspire. Grow."
+     data-fr="Découvrir. Partager. Inspirer. Grandir.">
+    Discover. Share. Inspire. Grow.
+  </p>
+
+  <div class="footer-links">
+    <a href="index.html" data-en="Home" data-fr="Accueil">Home</a>
+    <a href="about.html" data-en="About Me" data-fr="À propos">About Me</a>
+    <a href="index.html#community"
+       data-en="Community" data-fr="Communauté">Community</a>
+  </div>
+
+  <small>© 2026 Charlotte’s Wonders</small>
+
+</footer>
+
+<script>
+function changeLanguage(lang) {
+  document.documentElement.lang = lang;
+
+  document.querySelectorAll('[data-en][data-fr]')
+    .forEach(function(element) {
+      element.textContent = element.getAttribute('data-' + lang);
+    });
+
+  localStorage.setItem('language', lang);
+}
+
+changeLanguage(
+  localStorage.getItem('language') === 'fr' ? 'fr' : 'en'
+);
+</script>
+
+</body>
+</html>
