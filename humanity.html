@@ -1,0 +1,522 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Humanity & Purpose | Charlotte's Wonders</title>
+<link rel="stylesheet" href="style.css">
+
+<style>
+:root {
+  --sage: #526B59;
+  --terracotta: #C68C72;
+  --warm-beige: #F4E7D6;
+  --soft-gold: #B99A59;
+}
+
+.humanity-banner {
+  margin: 25px 4%;
+  padding: 65px 25px;
+  text-align: center;
+  background: linear-gradient(135deg, #edf1e8, #fffdf8, #f4e7d6);
+  border: 1px solid #d9cfb8;
+  border-radius: 10px;
+}
+
+.humanity-eyebrow {
+  color: var(--sage);
+  font-size: 11px;
+  letter-spacing: 3px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.humanity-banner h2 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(42px, 6vw, 72px);
+  color: var(--sage);
+  margin: 15px 0;
+}
+
+.humanity-banner p {
+  line-height: 1.8;
+}
+
+.humanity-intro {
+  max-width: 850px;
+  margin: auto;
+  padding: 40px 25px;
+  text-align: center;
+  line-height: 1.9;
+}
+
+.humanity-title {
+  font-family: 'Cormorant Garamond', serif;
+  color: var(--sage);
+  font-size: clamp(30px, 4vw, 42px);
+  margin: 15px 0;
+}
+
+.humanity-collections {
+  padding: 20px 5% 45px;
+  text-align: center;
+}
+
+.humanity-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 25px;
+  margin-top: 30px;
+}
+
+.humanity-card {
+  border: 1px solid #e4dbcb;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #fffdf8;
+  box-shadow: 0 4px 15px rgba(50, 65, 45, 0.06);
+}
+
+.humanity-card:nth-child(2) {
+  background: #f8eee7;
+}
+
+.humanity-card:nth-child(3) {
+  background: #edf1e8;
+}
+
+.humanity-card img {
+  width: 100%;
+  height: 245px;
+  object-fit: cover;
+  display: block;
+}
+
+.humanity-card-content {
+  padding: 25px 20px 30px;
+}
+
+.humanity-card h3 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 30px;
+  color: var(--sage);
+  margin: 10px 0 15px;
+}
+
+.humanity-card p {
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+.humanity-credit {
+  display: block;
+  font-size: 10px;
+  color: #756b65;
+  padding: 8px;
+}
+
+.humanity-coming {
+  display: block;
+  margin-top: 22px;
+  color: var(--sage);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+.humanity-message {
+  margin: 20px 4%;
+  padding: 50px 25px;
+  background: var(--sage);
+  color: #fffdf8;
+  text-align: center;
+  border-radius: 10px;
+}
+
+.humanity-message h2 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 38px;
+  color: #f4e7d6;
+  margin: 0 0 20px;
+}
+
+.humanity-message p {
+  max-width: 800px;
+  margin: auto;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(22px, 3vw, 30px);
+  font-style: italic;
+  line-height: 1.6;
+}
+
+.humanity-journey {
+  max-width: 800px;
+  margin: auto;
+  padding: 45px 25px;
+  text-align: center;
+  line-height: 1.9;
+}
+
+.humanity-community {
+  margin: 10px 4% 40px;
+  padding: 40px 25px;
+  background: var(--warm-beige);
+  border-radius: 10px;
+  text-align: center;
+  line-height: 1.8;
+}
+
+.humanity-button {
+  display: inline-block;
+  background: var(--sage);
+  color: white;
+  padding: 14px 25px;
+  text-decoration: none;
+  border-radius: 4px;
+  margin-top: 20px;
+  font-size: 12px;
+  letter-spacing: 1px;
+}
+
+.humanity-button:hover {
+  background: #3e5545;
+}
+
+@media (max-width: 850px) {
+  .humanity-grid {
+    grid-template-columns: 1fr;
+    max-width: 550px;
+    margin: 30px auto 0;
+  }
+
+  .humanity-banner {
+    padding: 45px 20px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="topbar">
+  <span data-en="A JOURNAL OF MEANINGFUL LIVING"
+        data-fr="UN JOURNAL POUR UNE VIE INSPIRÉE">
+    A JOURNAL OF MEANINGFUL LIVING
+  </span>
+
+  <div class="language">
+    <button onclick="changeLanguage('en')">EN</button> |
+    <button onclick="changeLanguage('fr')">FR</button>
+  </div>
+</div>
+
+<header class="brand">
+  <img src="images/Hibiscus.png"
+       class="brand-flower" alt="Hibiscus">
+
+  <h1>Charlotte’s Wonders</h1>
+
+  <p class="categories"
+     data-en="CULTURE • FOOD • FAITH • LIFESTYLE • PURPOSE"
+     data-fr="CULTURE • CUISINE • FOI • ART DE VIVRE • VOCATION">
+    CULTURE • FOOD • FAITH • LIFESTYLE • PURPOSE
+  </p>
+
+  <p class="tagline"
+     data-en="Rooted in my heritage, open to the world."
+     data-fr="Ancrée dans mon héritage, ouverte sur le monde.">
+    Rooted in my heritage, open to the world.
+  </p>
+</header>
+
+<nav>
+  <a href="index.html" data-en="HOME" data-fr="ACCUEIL">HOME</a>
+  <a href="culture.html" data-en="CULTURE" data-fr="CULTURE">CULTURE</a>
+  <a href="food.html" data-en="FOOD" data-fr="CUISINE">FOOD</a>
+  <a href="faith.html" data-en="FAITH" data-fr="FOI">FAITH</a>
+  <a href="lifestyle.html" data-en="LIFESTYLE" data-fr="ART DE VIVRE">LIFESTYLE</a>
+  <a href="music.html" data-en="MUSIC" data-fr="MUSIQUE">MUSIC</a>
+  <a href="innovation.html" data-en="INNOVATION" data-fr="INNOVATION">INNOVATION</a>
+  <a href="humanity.html" aria-current="page" style="color:var(--red)"
+     data-en="HUMANITY" data-fr="HUMANITÉ">HUMANITY</a>
+  <a href="about.html" data-en="ABOUT" data-fr="À PROPOS">ABOUT</a>
+  <a href="index.html#community" data-en="COMMUNITY" data-fr="COMMUNAUTÉ">COMMUNITY</a>
+</nav>
+
+<main>
+
+<section class="humanity-banner">
+
+  <span class="humanity-eyebrow"
+        data-en="COMPASSION • DIGNITY • PURPOSE"
+        data-fr="COMPASSION • DIGNITÉ • VOCATION">
+    COMPASSION • DIGNITY • PURPOSE
+  </span>
+
+  <h2 data-en="Humanity & Purpose"
+      data-fr="Humanité et vocation">
+    Humanity & Purpose
+  </h2>
+
+  <p data-en="Different journeys. Shared humanity. Meaningful lives."
+     data-fr="Des parcours différents. Une humanité commune. Des vies pleines de sens.">
+    Different journeys. Shared humanity. Meaningful lives.
+  </p>
+
+</section>
+
+<section class="humanity-intro">
+
+  <span class="humanity-eyebrow"
+        data-en="WHAT CONNECTS US"
+        data-fr="CE QUI NOUS UNIT">
+    WHAT CONNECTS US
+  </span>
+
+  <h2 class="humanity-title"
+      data-en="The Beauty of Being Human"
+      data-fr="La beauté de notre humanité">
+    The Beauty of Being Human
+  </h2>
+
+  <p data-en="Beyond our individual journeys, there is something that connects us all: our humanity. This space is dedicated to compassion, respect, understanding and the desire to live with greater purpose. It is a place to reflect, learn and explore the many ways we can bring goodness into the world."
+     data-fr="Au-delà de nos parcours individuels, quelque chose nous unit tous : notre humanité. Cet espace est consacré à la compassion, au respect, à la compréhension et au désir de donner davantage de sens à notre vie. Un lieu pour réfléchir, apprendre et explorer les différentes manières d'apporter du bien autour de nous.">
+    Beyond our individual journeys, there is something that connects us all: our humanity. This space is dedicated to compassion, respect, understanding and the desire to live with greater purpose. It is a place to reflect, learn and explore the many ways we can bring goodness into the world.
+  </p>
+
+</section>
+
+<section class="humanity-collections">
+
+  <h2 class="humanity-title"
+      data-en="Explore Our Collections"
+      data-fr="Découvrez nos collections">
+    Explore Our Collections
+  </h2>
+
+  <div class="humanity-grid">
+
+    <article class="humanity-card">
+
+      <img src="images/heart-of-humanity.png"
+           alt="Younger hands gently holding an elderly person's hand"
+           loading="lazy">
+
+      <span class="humanity-credit"
+            data-en="AI-generated illustration"
+            data-fr="Illustration générée par IA">
+        AI-generated illustration
+      </span>
+
+      <div class="humanity-card-content">
+
+        <span class="humanity-eyebrow"
+              data-en="COMPASSION"
+              data-fr="COMPASSION">
+          COMPASSION
+        </span>
+
+        <h3 data-en="The Heart of Humanity"
+            data-fr="Au cœur de l'humanité">
+          The Heart of Humanity
+        </h3>
+
+        <p data-en="Reflections on kindness, empathy, generosity and human dignity. Discover the importance of caring for others and the beauty of simple gestures that bring us closer together."
+           data-fr="Des réflexions sur la bienveillance, l'empathie, la générosité et la dignité humaine. Découvrez l'importance de prendre soin des autres et la beauté des gestes simples qui nous rapprochent.">
+          Reflections on kindness, empathy, generosity and human dignity. Discover the importance of caring for others and the beauty of simple gestures that bring us closer together.
+        </p>
+
+        <span class="humanity-coming"
+              data-en="Articles coming soon"
+              data-fr="Articles à venir">
+          Articles coming soon
+        </span>
+
+      </div>
+
+    </article>
+
+    <article class="humanity-card">
+
+      <img src="images/beyond-our-differences.png"
+           alt="Hands of different skin tones joining colorful woven threads"
+           loading="lazy">
+
+      <span class="humanity-credit"
+            data-en="AI-generated illustration"
+            data-fr="Illustration générée par IA">
+        AI-generated illustration
+      </span>
+
+      <div class="humanity-card-content">
+
+        <span class="humanity-eyebrow"
+              data-en="CONNECTION"
+              data-fr="LIEN HUMAIN">
+          CONNECTION
+        </span>
+
+        <h3 data-en="Beyond Our Differences"
+            data-fr="Au-delà de nos différences">
+          Beyond Our Differences
+        </h3>
+
+        <p data-en="Explore mutual respect, cultural understanding and the richness of our differences. A space to celebrate our individual identities while recognizing the humanity we share."
+           data-fr="Explorons le respect mutuel, la compréhension interculturelle et la richesse de nos différences. Un espace pour célébrer nos identités tout en reconnaissant notre humanité commune.">
+          Explore mutual respect, cultural understanding and the richness of our differences. A space to celebrate our individual identities while recognizing the humanity we share.
+        </p>
+
+        <span class="humanity-coming"
+              data-en="Articles coming soon"
+              data-fr="Articles à venir">
+          Articles coming soon
+        </span>
+
+      </div>
+
+    </article>
+
+    <article class="humanity-card">
+
+      <img src="images/purpose-and-impact.png"
+           alt="A peaceful tree-lined path illuminated by golden sunlight"
+           loading="lazy">
+
+      <span class="humanity-credit"
+            data-en="AI-generated illustration"
+            data-fr="Illustration générée par IA">
+        AI-generated illustration
+      </span>
+
+      <div class="humanity-card-content">
+
+        <span class="humanity-eyebrow"
+              data-en="A MEANINGFUL JOURNEY"
+              data-fr="UN PARCOURS PORTEUR DE SENS">
+          A MEANINGFUL JOURNEY
+        </span>
+
+        <h3 data-en="Purpose & Impact"
+            data-fr="Vocation et impact">
+          Purpose & Impact
+        </h3>
+
+        <p data-en="A space for aspirations, meaningful ambitions and the desire to make a positive difference. As this journey unfolds, future experiences and humanitarian activities may find their place here."
+           data-fr="Un espace consacré aux aspirations, aux ambitions porteuses de sens et au désir d'avoir un impact positif. Au fil de ce parcours, de futures expériences et activités humanitaires pourront y trouver leur place.">
+          A space for aspirations, meaningful ambitions and the desire to make a positive difference. As this journey unfolds, future experiences and humanitarian activities may find their place here.
+        </p>
+
+        <span class="humanity-coming"
+              data-en="A journey yet to unfold"
+              data-fr="Un parcours qui reste à découvrir">
+          A journey yet to unfold
+        </span>
+
+      </div>
+
+    </article>
+
+  </div>
+
+</section>
+
+<section class="humanity-message">
+
+  <h2 data-en="Our Guiding Message"
+      data-fr="Notre message essentiel">
+    Our Guiding Message
+  </h2>
+
+  <p data-en="Making a difference begins with recognizing the value of another human being. We may not have the means to change the entire world, but we can choose to bring kindness, understanding and hope wherever life takes us."
+     data-fr="Faire la différence commence par reconnaître la valeur de chaque être humain. Nous n'avons peut-être pas les moyens de changer le monde entier, mais nous pouvons choisir d'apporter de la bienveillance, de la compréhension et de l'espoir partout où la vie nous mène.">
+    Making a difference begins with recognizing the value of another human being. We may not have the means to change the entire world, but we can choose to bring kindness, understanding and hope wherever life takes us.
+  </p>
+
+</section>
+
+<section class="humanity-journey">
+
+  <span class="humanity-eyebrow"
+        data-en="ONE STEP AT A TIME"
+        data-fr="UN PAS À LA FOIS">
+    ONE STEP AT A TIME
+  </span>
+
+  <h2 class="humanity-title"
+      data-en="A Journey in the Making"
+      data-fr="Un parcours en devenir">
+    A Journey in the Making
+  </h2>
+
+  <p data-en="This chapter of Charlotte’s Wonders is still unfolding. For now, it is a space for reflection, learning and aspirations. In time, I hope to share authentic experiences, meaningful encounters and activities that reflect these values."
+     data-fr="Ce chapitre de Charlotte’s Wonders est encore en construction. Pour le moment, il s'agit d'un espace de réflexion, d'apprentissage et d'aspirations. Avec le temps, j'espère partager des expériences authentiques, des rencontres enrichissantes et des activités qui reflètent ces valeurs.">
+    This chapter of Charlotte’s Wonders is still unfolding. For now, it is a space for reflection, learning and aspirations. In time, I hope to share authentic experiences, meaningful encounters and activities that reflect these values.
+  </p>
+
+  <p>— Pherlaine</p>
+
+</section>
+
+<section class="humanity-community">
+
+  <h2 class="humanity-title"
+      data-en="What Does Humanity Mean to You?"
+      data-fr="Que signifie l'humanité pour vous ?">
+    What Does Humanity Mean to You?
+  </h2>
+
+  <p data-en="Every perspective carries a lesson. Let us continue to learn from one another with kindness, humility and respect."
+     data-fr="Chaque perspective porte un enseignement. Continuons à apprendre les uns des autres avec bienveillance, humilité et respect.">
+    Every perspective carries a lesson. Let us continue to learn from one another with kindness, humility and respect.
+  </p>
+
+  <a class="humanity-button" href="index.html#community"
+     data-en="JOIN OUR COMMUNITY"
+     data-fr="REJOIGNEZ NOTRE COMMUNAUTÉ">
+    JOIN OUR COMMUNITY
+  </a>
+
+</section>
+
+</main>
+
+<footer>
+
+  <h2>Charlotte’s Wonders</h2>
+
+  <p data-en="Discover. Share. Inspire. Grow."
+     data-fr="Découvrir. Partager. Inspirer. Grandir.">
+    Discover. Share. Inspire. Grow.
+  </p>
+
+  <div class="footer-links">
+    <a href="index.html" data-en="Home" data-fr="Accueil">Home</a>
+    <a href="about.html" data-en="About Me" data-fr="À propos">About Me</a>
+    <a href="index.html#community"
+       data-en="Community" data-fr="Communauté">Community</a>
+  </div>
+
+  <small>© 2026 Charlotte’s Wonders</small>
+
+</footer>
+
+<script>
+function changeLanguage(lang) {
+  document.documentElement.lang = lang;
+
+  document.querySelectorAll('[data-en][data-fr]').forEach(function(element) {
+    element.textContent = element.getAttribute('data-' + lang);
+  });
+
+  localStorage.setItem('language', lang);
+}
+
+changeLanguage(
+  localStorage.getItem('language') === 'fr' ? 'fr' : 'en'
+);
+</script>
+
+</body>
+</html>
