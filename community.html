@@ -1,0 +1,661 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Community & Connection | Charlotte’s Wonders</title>
+<link rel="stylesheet" href="style.css">
+
+<style>
+
+.community-banner {
+  margin: 25px 4%;
+  padding: 65px 25px;
+  text-align: center;
+  background: linear-gradient(135deg, #fffdf7, #fbeef0, #f8f0e4);
+  border: 1px solid #dfc9a5;
+  border-radius: 10px;
+}
+
+.community-eyebrow {
+  color: #a5223d;
+  font-size: 11px;
+  letter-spacing: 3px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.community-banner h2 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(36px, 6vw, 68px);
+  color: #841c32;
+  margin: 15px 0;
+}
+
+.community-banner p {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 24px;
+  font-style: italic;
+  color: #841c32;
+}
+
+.community-intro {
+  max-width: 800px;
+  margin: auto;
+  padding: 40px 25px;
+  text-align: center;
+}
+
+.community-title {
+  font-family: 'Cormorant Garamond', serif;
+  color: #841c32;
+  font-size: clamp(30px, 4vw, 44px);
+  margin: 12px 0 20px;
+}
+
+.community-intro p,
+.community-contact p,
+.community-privacy p {
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.community-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+  max-width: 1200px;
+  margin: auto;
+  padding: 10px 30px 45px;
+}
+
+.community-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 35px 25px;
+  border: 1px solid #d8bd92;
+  border-radius: 10px;
+  box-sizing: border-box;
+  transition: transform 0.25s, box-shadow 0.25s;
+}
+
+.community-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 25px rgba(100, 50, 40, 0.08);
+}
+
+.voice-card {
+  background: #f5dce1;
+}
+
+.collaboration-card {
+  background: #f8f0e4;
+}
+
+.subscription-card {
+  background: #fffdf7;
+}
+
+.community-icon {
+  width: 65px;
+  height: 65px;
+  color: #a5223d;
+  margin: 5px auto 20px;
+}
+
+.community-icon svg {
+  width: 100%;
+  height: 100%;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.4;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.community-card h3 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 32px;
+  color: #841c32;
+  margin: 10px 0 15px;
+}
+
+.community-card p {
+  font-size: 13px;
+  line-height: 1.9;
+  margin: 0 0 25px;
+}
+
+.community-button {
+  display: inline-block;
+  background: #a5223d;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 11px;
+  letter-spacing: 1px;
+  font-weight: 600;
+  padding: 15px 22px;
+  border-radius: 4px;
+  margin-top: auto;
+  transition: background 0.2s;
+}
+
+.community-button:hover {
+  background: #841c32;
+  color: #ffffff;
+}
+
+.community-quote {
+  margin: 15px 4%;
+  padding: 45px 30px;
+  background: #fff8ed;
+  border-top: 1px solid #c5a36a;
+  border-bottom: 1px solid #c5a36a;
+  text-align: center;
+}
+
+.community-quote p {
+  max-width: 850px;
+  margin: 20px auto;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(24px, 4vw, 34px);
+  line-height: 1.6;
+  font-style: italic;
+  color: #841c32;
+}
+
+.community-contact {
+  max-width: 800px;
+  margin: 35px auto;
+  padding: 35px 25px;
+  text-align: center;
+}
+
+.contact-email {
+  display: inline-block;
+  color: #a5223d;
+  font-size: clamp(13px, 3vw, 18px);
+  text-decoration: none;
+  border-bottom: 1px solid #c5a36a;
+  padding-bottom: 5px;
+  margin: 15px 0;
+  overflow-wrap: anywhere;
+}
+
+.contact-email:hover {
+  color: #841c32;
+}
+
+.community-privacy {
+  max-width: 850px;
+  margin: 20px auto 45px;
+  padding: 25px 30px;
+  background: #fffdf7;
+  border: 1px solid #e5d4bd;
+  border-radius: 8px;
+  box-sizing: border-box;
+}
+
+.community-privacy h3 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 27px;
+  color: #841c32;
+  margin: 5px 0 15px;
+}
+
+.community-privacy p {
+  font-size: 12px;
+  color: #65554e;
+  margin: 10px 0;
+}
+
+.community-privacy a {
+  color: #a5223d;
+}
+
+.community-closing {
+  text-align: center;
+  padding: 25px 20px 40px;
+}
+
+.community-closing p {
+  font-family: 'Allura', cursive;
+  font-size: 35px;
+  color: #a5223d;
+}
+
+@media (max-width: 850px) {
+  .community-grid {
+    grid-template-columns: 1fr;
+    max-width: 550px;
+    padding: 10px 20px 35px;
+  }
+
+  .community-banner {
+    padding: 45px 20px;
+  }
+
+  .community-privacy {
+    margin: 20px 5% 35px;
+  }
+
+  .community-card {
+    padding: 30px 25px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .community-card {
+    transition: none;
+  }
+
+  .community-card:hover {
+    transform: none;
+  }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="topbar">
+  <span data-en="A JOURNAL OF MEANINGFUL LIVING"
+        data-fr="UN JOURNAL POUR UNE VIE INSPIRÉE">
+    A JOURNAL OF MEANINGFUL LIVING
+  </span>
+
+  <div class="language">
+    <button onclick="changeLanguage('en')">EN</button> |
+    <button onclick="changeLanguage('fr')">FR</button>
+  </div>
+</div>
+
+<header class="brand">
+
+  <img src="images/Hibiscus.png"
+       class="brand-flower"
+       alt="Hibiscus">
+
+  <h1>Charlotte’s Wonders</h1>
+
+  <p class="categories"
+     data-en="CULTURE • FOOD • FAITH • LIFESTYLE • PURPOSE"
+     data-fr="CULTURE • CUISINE • FOI • ART DE VIVRE • VOCATION">
+    CULTURE • FOOD • FAITH • LIFESTYLE • PURPOSE
+  </p>
+
+  <p class="tagline"
+     data-en="Rooted in my heritage, open to the world."
+     data-fr="Ancrée dans mon héritage, ouverte sur le monde.">
+    Rooted in my heritage, open to the world.
+  </p>
+
+</header>
+
+<nav>
+
+  <a href="index.html"
+     data-en="HOME" data-fr="ACCUEIL">HOME</a>
+
+  <a href="culture.html"
+     data-en="CULTURE" data-fr="CULTURE">CULTURE</a>
+
+  <a href="food.html"
+     data-en="FOOD" data-fr="CUISINE">FOOD</a>
+
+  <a href="faith.html"
+     data-en="FAITH" data-fr="FOI">FAITH</a>
+
+  <a href="lifestyle.html"
+     data-en="LIFESTYLE" data-fr="ART DE VIVRE">LIFESTYLE</a>
+
+  <a href="music.html"
+     data-en="MUSIC" data-fr="MUSIQUE">MUSIC</a>
+
+  <a href="innovation.html"
+     data-en="INNOVATION" data-fr="INNOVATION">INNOVATION</a>
+
+  <a href="humanity.html"
+     data-en="HUMANITY" data-fr="HUMANITÉ">HUMANITY</a>
+
+  <a href="about.html"
+     data-en="ABOUT" data-fr="À PROPOS">ABOUT</a>
+
+  <a href="community.html"
+     aria-current="page"
+     style="color:var(--red)"
+     data-en="COMMUNITY" data-fr="COMMUNAUTÉ">COMMUNITY</a>
+
+</nav>
+
+<main>
+
+<section class="community-banner">
+
+  <span class="community-eyebrow"
+        data-en="A PLACE WHERE EVERY VOICE MATTERS"
+        data-fr="UN ESPACE OÙ CHAQUE VOIX COMPTE">
+    A PLACE WHERE EVERY VOICE MATTERS
+  </span>
+
+  <h2 data-en="Community & Connection"
+      data-fr="Communauté & Échanges">
+    Community & Connection
+  </h2>
+
+  <p data-en="Many voices. Shared wisdom. Meaningful connections."
+     data-fr="Des voix multiples, des savoirs partagés et des rencontres enrichissantes.">
+    Many voices. Shared wisdom. Meaningful connections.
+  </p>
+
+</section>
+
+<section class="community-intro">
+
+  <span class="community-eyebrow"
+        data-en="YOU BELONG HERE"
+        data-fr="VOUS AVEZ VOTRE PLACE ICI">
+    YOU BELONG HERE
+  </span>
+
+  <h2 class="community-title"
+      data-en="Let’s Build Something Meaningful Together"
+      data-fr="Construisons ensemble quelque chose de beau">
+    Let’s Build Something Meaningful Together
+  </h2>
+
+  <p data-en="Charlotte’s Wonders is more than a journal. It is an invitation to connect, exchange ideas, celebrate our differences and learn from one another."
+     data-fr="Charlotte’s Wonders est bien plus qu'un journal. C'est une invitation à tisser des liens, à échanger des idées, à célébrer nos différences et à nous enrichir mutuellement.">
+    Charlotte’s Wonders is more than a journal. It is an invitation to connect, exchange ideas, celebrate our differences and learn from one another.
+  </p>
+
+  <p data-en="Whether you wish to share your thoughts, contribute your knowledge, explore a collaboration or simply stay informed, you are warmly welcome."
+     data-fr="Que vous souhaitiez partager vos réflexions, transmettre votre savoir, envisager une collaboration ou simplement suivre nos actualités, vous êtes les bienvenus.">
+    Whether you wish to share your thoughts, contribute your knowledge, explore a collaboration or simply stay informed, you are warmly welcome.
+  </p>
+
+</section>
+
+<section class="community-grid">
+
+  <article class="community-card voice-card">
+
+    <div class="community-icon" aria-hidden="true">
+      <svg viewBox="0 0 48 48">
+        <path d="M39 22c0 9-7 15-17 15-3 0-6-.5-8-2L5 40l3-10c-2-2-3-5-3-8C5 13 12 7 22 7s17 6 17 15z"/>
+        <path d="M14 18h16M14 24h16M14 30h9"/>
+      </svg>
+    </div>
+
+    <span class="community-eyebrow"
+          data-en="YOUR IDEAS MATTER"
+          data-fr="VOS IDÉES COMPTENT">
+      YOUR IDEAS MATTER
+    </span>
+
+    <h3 data-en="Share Your Voice"
+        data-fr="Exprimez-vous">
+      Share Your Voice
+    </h3>
+
+    <p data-en="Have a question, a personal experience, an idea or a topic you would like us to explore? This is your space to express yourself freely and contribute to our conversations."
+       data-fr="Vous avez une question, une expérience à raconter, une idée ou un sujet que vous aimeriez nous voir aborder ? Cet espace vous est réservé pour vous exprimer librement et enrichir nos échanges.">
+      Have a question, a personal experience, an idea or a topic you would like us to explore? This is your space to express yourself freely and contribute to our conversations.
+    </p>
+
+    <a class="community-button"
+       href="https://docs.google.com/forms/d/e/1FAIpQLScy_rCCBoVoM4IUvKSqzxpMxc_rAmbAxMz2Y1JT2P9BupQT-w/viewform"
+       target="_blank"
+       rel="noopener noreferrer"
+       data-en="SHARE WITH US"
+       data-fr="PARTAGEZ AVEC NOUS">
+      SHARE WITH US
+    </a>
+
+  </article>
+
+  <article class="community-card collaboration-card">
+
+    <div class="community-icon" aria-hidden="true">
+      <svg viewBox="0 0 48 48">
+        <path d="M4 15l8-5 8 5-8 18-8-5z"/>
+        <path d="M44 15l-8-5-8 5 8 18 8-5z"/>
+        <path d="M18 19l6-5 6 3"/>
+        <path d="M13 30l13 10c2 1 4-1 3-3"/>
+        <path d="M20 30l12 7c2 1 4-2 2-4"/>
+        <path d="M24 26l12 7"/>
+        <path d="M18 19l-3 5c-1 3 2 4 4 2l5-4 11 9"/>
+      </svg>
+    </div>
+
+    <span class="community-eyebrow"
+          data-en="CREATE TOGETHER"
+          data-fr="CRÉONS ENSEMBLE">
+      CREATE TOGETHER
+    </span>
+
+    <h3 data-en="Let’s Collaborate"
+        data-fr="Collaborons ensemble">
+      Let’s Collaborate
+    </h3>
+
+    <p data-en="Are you a writer, an artist, a cultural enthusiast, a professional or someone with a meaningful idea to share? Let us explore how our knowledge, talents and experiences could come together."
+       data-fr="Vous êtes écrivain, artiste, passionné de culture, professionnel ou simplement porteur d'une idée qui vous tient à cœur ? Découvrons comment nos savoirs, nos talents et nos expériences pourraient se compléter.">
+      Are you a writer, an artist, a cultural enthusiast, a professional or someone with a meaningful idea to share? Let us explore how our knowledge, talents and experiences could come together.
+    </p>
+
+    <a class="community-button"
+       href="https://docs.google.com/forms/d/e/1FAIpQLSe4O9mHli-dmu3hR2fnEJhXtICJImE3agQtcs4OKWLI7uF-2Q/viewform"
+       target="_blank"
+       rel="noopener noreferrer"
+       data-en="LET’S COLLABORATE"
+       data-fr="PROPOSEZ UNE COLLABORATION">
+      LET’S COLLABORATE
+    </a>
+
+  </article>
+
+  <article class="community-card subscription-card">
+
+    <div class="community-icon" aria-hidden="true">
+      <svg viewBox="0 0 48 48">
+        <rect x="5" y="12" width="38" height="27" rx="3"/>
+        <path d="M6 15l18 13 18-13"/>
+        <path d="M6 37l12-12M42 37L30 25"/>
+        <path d="M24 7V3M15 8l-3-4M33 8l3-4"/>
+      </svg>
+    </div>
+
+    <span class="community-eyebrow"
+          data-en="BE PART OF OUR JOURNEY"
+          data-fr="PARTAGEONS CETTE AVENTURE">
+      BE PART OF OUR JOURNEY
+    </span>
+
+    <h3 data-en="Stay Connected"
+        data-fr="Restons en contact">
+      Stay Connected
+    </h3>
+
+    <p data-en="Join our mailing list to receive future newsletters, inspiring articles, cultural discoveries and updates about the projects and conversations taking shape at Charlotte’s Wonders."
+       data-fr="Inscrivez-vous pour recevoir nos prochaines lettres d'information, découvrir des articles inspirants et des richesses culturelles, et suivre les projets et les échanges qui prennent vie au sein de Charlotte’s Wonders.">
+      Join our mailing list to receive future newsletters, inspiring articles, cultural discoveries and updates about the projects and conversations taking shape at Charlotte’s Wonders.
+    </p>
+
+    <a class="community-button"
+       href="https://docs.google.com/forms/d/e/1FAIpQLSfw9R6Ggca082r07gYIvhGG3YsZxaccjoAqwhMz5mDaKRZfJA/viewform"
+       target="_blank"
+       rel="noopener noreferrer"
+       data-en="SUBSCRIBE"
+       data-fr="S’INSCRIRE">
+      SUBSCRIBE
+    </a>
+
+  </article>
+
+</section>
+
+<section class="community-quote">
+
+  <span class="community-eyebrow"
+        data-en="OUR SHARED PHILOSOPHY"
+        data-fr="NOTRE PHILOSOPHIE">
+    OUR SHARED PHILOSOPHY
+  </span>
+
+  <p data-en="Everyone has something to teach, something to learn and something meaningful to share. Let us create a space where knowledge travels freely, differences are respected and connections inspire growth."
+     data-fr="Chacun de nous a quelque chose à transmettre, à apprendre et à partager. Créons un espace où le savoir circule librement, où les différences sont respectées et où les rencontres nous inspirent à grandir.">
+    Everyone has something to teach, something to learn and something meaningful to share. Let us create a space where knowledge travels freely, differences are respected and connections inspire growth.
+  </p>
+
+</section>
+
+<section class="community-contact">
+
+  <span class="community-eyebrow"
+        data-en="A MORE PERSONAL CONNECTION"
+        data-fr="UN ÉCHANGE PLUS PERSONNEL">
+    A MORE PERSONAL CONNECTION
+  </span>
+
+  <h2 class="community-title"
+      data-en="Let’s Get in Touch"
+      data-fr="Échangeons ensemble">
+    Let’s Get in Touch
+  </h2>
+
+  <p data-en="Would you prefer to contact us directly? For private messages, general inquiries or questions about Charlotte’s Wonders, feel free to write to us."
+     data-fr="Vous préférez nous contacter directement ? Pour un message privé, une demande de renseignements ou toute question concernant Charlotte’s Wonders, n'hésitez pas à nous écrire.">
+    Would you prefer to contact us directly? For private messages, general inquiries or questions about Charlotte’s Wonders, feel free to write to us.
+  </p>
+
+  <a class="contact-email"
+     href="mailto:charlottesheritages@gmail.com">
+    charlottesheritages@gmail.com
+  </a>
+
+  <p data-en="We look forward to hearing from you."
+     data-fr="Au plaisir de vous lire.">
+    We look forward to hearing from you.
+  </p>
+
+</section>
+
+<section class="community-privacy">
+
+  <h3 data-en="Your Privacy Matters"
+      data-fr="Le respect de votre vie privée">
+    Your Privacy Matters
+  </h3>
+
+  <p data-en="Your submissions are not automatically published on Charlotte’s Wonders. Personal stories and contributions will only be published with your permission."
+     data-fr="Les messages que vous nous adressez ne sont pas publiés automatiquement sur Charlotte’s Wonders. Vos témoignages et contributions ne seront rendus publics qu'avec votre accord.">
+    Your submissions are not automatically published on Charlotte’s Wonders. Personal stories and contributions will only be published with your permission.
+  </p>
+
+  <p data-en="Our community forms are hosted by Google Forms. Please avoid including passwords, financial details or other sensitive personal information in your submissions."
+     data-fr="Nos formulaires sont hébergés par Google Forms. Nous vous invitons à ne pas y communiquer de mots de passe, de coordonnées bancaires ni d'autres informations personnelles sensibles.">
+    Our community forms are hosted by Google Forms. Please avoid including passwords, financial details or other sensitive personal information in your submissions.
+  </p>
+
+  <p data-en="Email addresses provided through our subscription form are intended for communications related to Charlotte’s Wonders. You may request to unsubscribe or have your submitted information deleted by contacting us directly."
+     data-fr="Les adresses e-mail recueillies lors de votre inscription sont destinées aux communications de Charlotte’s Wonders. Vous pouvez demander à vous désinscrire ou à faire supprimer les informations que vous nous avez transmises en nous contactant directement.">
+    Email addresses provided through our subscription form are intended for communications related to Charlotte’s Wonders. You may request to unsubscribe or have your submitted information deleted by contacting us directly.
+  </p>
+
+  <a href="https://policies.google.com/privacy"
+     target="_blank"
+     rel="noopener noreferrer"
+     data-en="Google Privacy Policy"
+     data-fr="Règles de confidentialité de Google">
+    Google Privacy Policy
+  </a>
+
+</section>
+
+<section class="community-closing">
+
+  <p data-en="Discover. Share. Inspire. Grow."
+     data-fr="Découvrir. Partager. Inspirer. Grandir.">
+    Discover. Share. Inspire. Grow.
+  </p>
+
+  <span class="community-eyebrow">
+    CHARLOTTE’S WONDERS
+  </span>
+
+</section>
+
+</main>
+
+<footer>
+
+  <h2>Charlotte’s Wonders</h2>
+
+  <p data-en="Discover. Share. Inspire. Grow."
+     data-fr="Découvrir. Partager. Inspirer. Grandir.">
+    Discover. Share. Inspire. Grow.
+  </p>
+
+  <div class="footer-links">
+
+    <a href="index.html"
+       data-en="Home"
+       data-fr="Accueil">Home</a>
+
+    <a href="about.html"
+       data-en="About Me"
+       data-fr="À propos">About Me</a>
+
+    <a href="community.html"
+       data-en="Community"
+       data-fr="Communauté">Community</a>
+
+  </div>
+
+  <small>© 2026 Charlotte’s Wonders</small>
+
+</footer>
+
+<script>
+
+function changeLanguage(lang) {
+
+  document.documentElement.lang = lang;
+
+  document.querySelectorAll('[data-en][data-fr]').forEach(function(element) {
+    element.textContent = element.getAttribute('data-' + lang);
+  });
+
+  document.title = lang === 'fr'
+    ? 'Communauté & Échanges | Charlotte’s Wonders'
+    : 'Community & Connection | Charlotte’s Wonders';
+
+  try {
+    localStorage.setItem('language', lang);
+  } catch (error) {
+    // Language switching remains available.
+  }
+
+}
+
+let savedLanguage = 'en';
+
+try {
+  savedLanguage = localStorage.getItem('language') === 'fr'
+    ? 'fr'
+    : 'en';
+} catch (error) {
+  savedLanguage = 'en';
+}
+
+changeLanguage(savedLanguage);
+
+</script>
+
+</body>
+</html>
